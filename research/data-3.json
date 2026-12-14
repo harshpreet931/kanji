@@ -1,0 +1,1854 @@
+[
+  {
+    "k": "大",
+    "keyword": "big",
+    "meanings": [
+      "big",
+      "large",
+      "great"
+    ],
+    "strokes": 3,
+    "on": [
+      "ダイ",
+      "タイ"
+    ],
+    "kun": [
+      "おお.きい",
+      "おお"
+    ],
+    "origin": "A pictograph of a person standing tall with arms and legs spread as wide as possible.",
+    "parts": [
+      {
+        "c": "一",
+        "n": "one / outstretched arms"
+      },
+      {
+        "c": "人",
+        "n": "person"
+      }
+    ],
+    "story": "A person throws their arms out wide to show you how BIG the fish was.",
+    "readingHook": "OOKII: \"Oh, keep it!\" you gasp at the BIG present. DAI: the BIG dice.",
+    "readingTip": "As an adjective it's おおきい (大きい); in compounds like 大学 it's ダイ, and in 大切 it's タイ.",
+    "vocab": [
+      {
+        "w": "大きい",
+        "r": "おおきい",
+        "m": "big"
+      },
+      {
+        "w": "大学",
+        "r": "だいがく",
+        "m": "university"
+      },
+      {
+        "w": "大好き",
+        "r": "だいすき",
+        "m": "really like, love"
+      },
+      {
+        "w": "大人",
+        "r": "おとな",
+        "m": "adult",
+        "irr": true
+      },
+      {
+        "w": "大切",
+        "r": "たいせつ",
+        "m": "important, precious"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "この[犬|いぬ]は[大|おお]きいです。",
+        "en": "This dog is big."
+      },
+      {
+        "jp": "[兄|あに]は[大学|だいがく]の[学生|がくせい]です。",
+        "en": "My older brother is a university student."
+      }
+    ],
+    "lookalikes": [
+      "犬",
+      "太",
+      "天",
+      "人"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "小",
+    "keyword": "small",
+    "meanings": [
+      "small",
+      "little"
+    ],
+    "strokes": 3,
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "ちい.さい",
+      "こ",
+      "お"
+    ],
+    "origin": "A pictograph of three tiny grains or dots, a picture of something small.",
+    "parts": [
+      {
+        "c": "亅",
+        "n": "hook"
+      },
+      {
+        "c": "八",
+        "n": "two dots"
+      }
+    ],
+    "story": "A tiny hook with two crumbs beside it: everything here is SMALL enough to fit in your palm.",
+    "readingHook": "CHIISAI: \"Cheese, sigh!\" says the mouse with the SMALL piece of cheese.",
+    "readingTip": "As an adjective it's ちいさい (小さい); in compounds like 小学校 it's ショウ, and in a few native words it's こ (小鳥).",
+    "vocab": [
+      {
+        "w": "小さい",
+        "r": "ちいさい",
+        "m": "small"
+      },
+      {
+        "w": "小学校",
+        "r": "しょうがっこう",
+        "m": "elementary school"
+      },
+      {
+        "w": "小学生",
+        "r": "しょうがくせい",
+        "m": "elementary school student"
+      },
+      {
+        "w": "小鳥",
+        "r": "ことり",
+        "m": "little bird"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[小|ちい]さいかばんがほしいです。",
+        "en": "I want a small bag."
+      },
+      {
+        "jp": "[妹|いもうと]は[小学生|しょうがくせい]です。",
+        "en": "My younger sister is an elementary school student."
+      }
+    ],
+    "lookalikes": [
+      "少",
+      "水"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "長",
+    "keyword": "long",
+    "meanings": [
+      "long",
+      "chief",
+      "leader"
+    ],
+    "strokes": 8,
+    "on": [
+      "チョウ"
+    ],
+    "kun": [
+      "なが.い"
+    ],
+    "origin": "A pictograph of an elderly person with long flowing hair, leaning on a staff; elders were also the leaders.",
+    "parts": [],
+    "story": "An old chief with hair so LONG it sweeps the floor, combed into neat horizontal lines down his back.",
+    "readingHook": "NAGAI: \"Nag, guy!\" Your boss nags for a LONG time.",
+    "readingTip": "Alone as an adjective it's ながい (長い); for 'chief' in compounds like 社長 and 校長 it's チョウ.",
+    "vocab": [
+      {
+        "w": "長い",
+        "r": "ながい",
+        "m": "long"
+      },
+      {
+        "w": "社長",
+        "r": "しゃちょう",
+        "m": "company president"
+      },
+      {
+        "w": "校長",
+        "r": "こうちょう",
+        "m": "school principal"
+      },
+      {
+        "w": "長さ",
+        "r": "ながさ",
+        "m": "length"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[母|はは]の[髪|かみ]は[長|なが]いです。",
+        "en": "My mother's hair is long."
+      },
+      {
+        "jp": "[校長先生|こうちょうせんせい]はやさしいです。",
+        "en": "The principal is kind."
+      }
+    ],
+    "lookalikes": [],
+    "group": "qualities"
+  },
+  {
+    "k": "高",
+    "keyword": "tall",
+    "meanings": [
+      "tall",
+      "high",
+      "expensive"
+    ],
+    "strokes": 10,
+    "on": [
+      "コウ"
+    ],
+    "kun": [
+      "たか.い"
+    ],
+    "origin": "A pictograph of a tall, multi-storied watchtower standing on a base.",
+    "parts": [
+      {
+        "c": "亠",
+        "n": "lid / roof"
+      },
+      {
+        "c": "口",
+        "n": "mouth / window"
+      },
+      {
+        "c": "冂",
+        "n": "frame / building"
+      }
+    ],
+    "story": "A TALL tower stacked with a roof, a window, and another window: the higher the floor, the higher the rent.",
+    "readingHook": "TAKAI: \"Talk, guy!\" The TALL salesman sets an expensive price.",
+    "readingTip": "As an adjective it's たかい (高い, tall or expensive); in compounds like 高校 it's コウ.",
+    "vocab": [
+      {
+        "w": "高い",
+        "r": "たかい",
+        "m": "tall, high; expensive"
+      },
+      {
+        "w": "高校",
+        "r": "こうこう",
+        "m": "high school"
+      },
+      {
+        "w": "高校生",
+        "r": "こうこうせい",
+        "m": "high school student"
+      },
+      {
+        "w": "最高",
+        "r": "さいこう",
+        "m": "the best, awesome"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "この[時計|とけい]は[高|たか]いです。",
+        "en": "This watch is expensive."
+      },
+      {
+        "jp": "[富士山|ふじさん]は[日本|にほん]で[一番|いちばん][高|たか]い[山|やま]です。",
+        "en": "Mt. Fuji is the tallest mountain in Japan."
+      }
+    ],
+    "lookalikes": [
+      "京",
+      "週"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "安",
+    "keyword": "cheap",
+    "meanings": [
+      "cheap",
+      "safe",
+      "peaceful",
+      "relaxed"
+    ],
+    "strokes": 6,
+    "on": [
+      "アン"
+    ],
+    "kun": [
+      "やす.い"
+    ],
+    "origin": "宀 (roof) over 女 (woman): a woman safely at home suggested peace and calm; 'cheap' is a later extended sense.",
+    "parts": [
+      {
+        "c": "宀",
+        "n": "roof"
+      },
+      {
+        "c": "女",
+        "n": "woman"
+      }
+    ],
+    "story": "A woman relaxes under her own roof, calm and safe, because the rent was so CHEAP.",
+    "readingHook": "YASUI: \"Yes, sweet!\" you cheer at a CHEAP price.",
+    "readingTip": "As an adjective it's やすい (安い, cheap); in compounds about safety or calm like 安心 it's アン.",
+    "vocab": [
+      {
+        "w": "安い",
+        "r": "やすい",
+        "m": "cheap"
+      },
+      {
+        "w": "安心",
+        "r": "あんしん",
+        "m": "relief, peace of mind"
+      },
+      {
+        "w": "安全",
+        "r": "あんぜん",
+        "m": "safe, safety"
+      },
+      {
+        "w": "不安",
+        "r": "ふあん",
+        "m": "anxious, uneasy"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "このレストランは[安|やす]くておいしいです。",
+        "en": "This restaurant is cheap and tasty."
+      },
+      {
+        "jp": "[日本|にほん]は[安全|あんぜん]な[国|くに]です。",
+        "en": "Japan is a safe country."
+      }
+    ],
+    "lookalikes": [
+      "女",
+      "字"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "新",
+    "keyword": "new",
+    "meanings": [
+      "new",
+      "fresh"
+    ],
+    "strokes": 13,
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "あたら.しい",
+      "あら.た"
+    ],
+    "origin": "A tree (木) under a blade (辛, simplified to 立) beside an axe (斤): freshly cut wood, hence 'new'.",
+    "parts": [
+      {
+        "c": "立",
+        "n": "stand"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      },
+      {
+        "c": "斤",
+        "n": "axe"
+      }
+    ],
+    "story": "Stand by the tree, swing the axe, and you get fresh, NEW lumber that smells brand new.",
+    "readingHook": "SHIN: a brand NEW, SHINy car. ATARASHII: \"A tarot shiny!\" a NEW deck.",
+    "readingTip": "As an adjective it's あたらしい (新しい); in compounds like 新聞 and 新年 it's シン.",
+    "vocab": [
+      {
+        "w": "新しい",
+        "r": "あたらしい",
+        "m": "new"
+      },
+      {
+        "w": "新聞",
+        "r": "しんぶん",
+        "m": "newspaper"
+      },
+      {
+        "w": "新年",
+        "r": "しんねん",
+        "m": "New Year"
+      },
+      {
+        "w": "新幹線",
+        "r": "しんかんせん",
+        "m": "bullet train"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[新|あたら]しいくつを[買|か]いました。",
+        "en": "I bought new shoes."
+      },
+      {
+        "jp": "[父|ちち]は[毎朝|まいあさ][新聞|しんぶん]を[読|よ]みます。",
+        "en": "My father reads the newspaper every morning."
+      }
+    ],
+    "lookalikes": [
+      "親",
+      "話"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "古",
+    "keyword": "old",
+    "meanings": [
+      "old (things)",
+      "used",
+      "ancient"
+    ],
+    "strokes": 5,
+    "on": [
+      "コ"
+    ],
+    "kun": [
+      "ふる.い"
+    ],
+    "origin": "Traditionally explained as 十 (ten) + 口 (mouth): a story passed through ten generations of mouths is old. The original pictograph is debated.",
+    "parts": [
+      {
+        "c": "十",
+        "n": "ten"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ],
+    "story": "A tale told by TEN MOUTHS in a row, grandparent to grandchild, must be really OLD.",
+    "readingHook": "FURUI: \"Fur, ooey!\" The OLD fur coat smells musty.",
+    "readingTip": "As an adjective it's ふるい (古い, for things, not people's age); in compounds like 中古 it's コ.",
+    "vocab": [
+      {
+        "w": "古い",
+        "r": "ふるい",
+        "m": "old (things)"
+      },
+      {
+        "w": "中古",
+        "r": "ちゅうこ",
+        "m": "used, second-hand"
+      },
+      {
+        "w": "古本",
+        "r": "ふるほん",
+        "m": "used book"
+      },
+      {
+        "w": "古代",
+        "r": "こだい",
+        "m": "ancient times"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "この[家|いえ]はとても[古|ふる]いです。",
+        "en": "This house is very old."
+      },
+      {
+        "jp": "[中古|ちゅうこ]の[車|くるま]を[買|か]いました。",
+        "en": "I bought a used car."
+      }
+    ],
+    "lookalikes": [
+      "右",
+      "石",
+      "早"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "多",
+    "keyword": "many",
+    "meanings": [
+      "many",
+      "much",
+      "a lot"
+    ],
+    "strokes": 6,
+    "on": [
+      "タ"
+    ],
+    "kun": [
+      "おお.い"
+    ],
+    "origin": "Two pieces of meat (drawn like 夕) stacked on top of each other: piled up, plentiful.",
+    "parts": [
+      {
+        "c": "夕",
+        "n": "evening"
+      },
+      {
+        "c": "夕",
+        "n": "evening"
+      }
+    ],
+    "story": "Evening after evening after evening: so MANY evenings stacked up you lost count.",
+    "readingHook": "OOI: \"Oh-ee!\" you shout at the MANY people in the crowd.",
+    "readingTip": "As an adjective it's おおい (多い); in compounds like 多分 it's タ. Note: 多い is not used directly before a noun (say 多くの人, not 多い人).",
+    "vocab": [
+      {
+        "w": "多い",
+        "r": "おおい",
+        "m": "many, a lot"
+      },
+      {
+        "w": "多分",
+        "r": "たぶん",
+        "m": "probably, maybe"
+      },
+      {
+        "w": "多く",
+        "r": "おおく",
+        "m": "many, much (noun)"
+      },
+      {
+        "w": "多少",
+        "r": "たしょう",
+        "m": "more or less, somewhat"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[東京|とうきょう]は[人|ひと]が[多|おお]いです。",
+        "en": "Tokyo has a lot of people."
+      },
+      {
+        "jp": "[明日|あした]は[多分|たぶん][雨|あめ]です。",
+        "en": "It will probably rain tomorrow."
+      }
+    ],
+    "lookalikes": [
+      "夕",
+      "名",
+      "外"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "少",
+    "keyword": "few",
+    "meanings": [
+      "few",
+      "little",
+      "a bit"
+    ],
+    "strokes": 4,
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "origin": "小 (small) with an extra slanting stroke, picturing tiny bits being shaved away: few, a little.",
+    "parts": [
+      {
+        "c": "小",
+        "n": "small"
+      },
+      {
+        "c": "丿",
+        "n": "slash"
+      }
+    ],
+    "story": "Take something SMALL and slash a bit more off: now there are only a FEW crumbs left.",
+    "readingHook": "SUKOSHI: \"Sue, coach, she\" only played a FEW minutes, just a little.",
+    "readingTip": "すこし (少し) means 'a little'; すくない (少ない) means 'few'; in compounds like 少年 it's ショウ.",
+    "vocab": [
+      {
+        "w": "少し",
+        "r": "すこし",
+        "m": "a little, a bit"
+      },
+      {
+        "w": "少ない",
+        "r": "すくない",
+        "m": "few, scarce"
+      },
+      {
+        "w": "少年",
+        "r": "しょうねん",
+        "m": "boy, youth"
+      },
+      {
+        "w": "少々",
+        "r": "しょうしょう",
+        "m": "a little (polite)"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[日本語|にほんご]が[少|すこ]し[分|わ]かります。",
+        "en": "I understand a little Japanese."
+      },
+      {
+        "jp": "[少々|しょうしょう]お[待|ま]ちください。",
+        "en": "Please wait a moment."
+      }
+    ],
+    "lookalikes": [
+      "小",
+      "歩"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "白",
+    "keyword": "white",
+    "meanings": [
+      "white",
+      "blank"
+    ],
+    "strokes": 5,
+    "on": [
+      "ハク"
+    ],
+    "kun": [
+      "しろ",
+      "しろ.い"
+    ],
+    "origin": "The original pictograph is debated (perhaps an acorn or a thumbnail); a useful reading is 日 (sun) with a ray of light on top: bright, white.",
+    "parts": [
+      {
+        "c": "丿",
+        "n": "drop / ray"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      }
+    ],
+    "story": "The sun with one ray shooting off its top shines so bright everything turns WHITE.",
+    "readingHook": "SHIRO: a WHITE SHIRt, oh! Spotless.",
+    "readingTip": "Alone it's しろ (noun) or しろい (adjective); in compounds like 白鳥 it's ハク. 面白い (おもしろい) is a key word to know.",
+    "vocab": [
+      {
+        "w": "白い",
+        "r": "しろい",
+        "m": "white"
+      },
+      {
+        "w": "白",
+        "r": "しろ",
+        "m": "white (color)"
+      },
+      {
+        "w": "面白い",
+        "r": "おもしろい",
+        "m": "interesting, funny"
+      },
+      {
+        "w": "白鳥",
+        "r": "はくちょう",
+        "m": "swan"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[白|しろ]いシャツを[着|き]ています。",
+        "en": "I'm wearing a white shirt."
+      },
+      {
+        "jp": "この[本|ほん]はとても[面白|おもしろ]いです。",
+        "en": "This book is very interesting."
+      }
+    ],
+    "lookalikes": [
+      "百",
+      "日",
+      "自",
+      "目"
+    ],
+    "group": "qualities"
+  },
+  {
+    "k": "年",
+    "keyword": "year",
+    "meanings": [
+      "year",
+      "age"
+    ],
+    "strokes": 6,
+    "on": [
+      "ネン"
+    ],
+    "kun": [
+      "とし"
+    ],
+    "origin": "Originally a person carrying a bundle of ripe grain on their back: the harvest that comes once a YEAR.",
+    "parts": [
+      {
+        "c": "𠂉",
+        "n": "grain head"
+      },
+      {
+        "c": "干",
+        "n": "pole"
+      }
+    ],
+    "story": "A farmer hoists a heavy sheaf of rice on a pole: the harvest only happens once a YEAR.",
+    "readingHook": "NEN: \"Nine, ten…\" counting the YEARS.",
+    "readingTip": "Counting years and in compounds it's ネン (2026年, 来年); alone 'age/year' is とし; 今年 is read ことし.",
+    "vocab": [
+      {
+        "w": "今年",
+        "r": "ことし",
+        "m": "this year",
+        "irr": true
+      },
+      {
+        "w": "来年",
+        "r": "らいねん",
+        "m": "next year"
+      },
+      {
+        "w": "去年",
+        "r": "きょねん",
+        "m": "last year"
+      },
+      {
+        "w": "一年生",
+        "r": "いちねんせい",
+        "m": "first-year student"
+      },
+      {
+        "w": "年",
+        "r": "とし",
+        "m": "year; age"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[来年|らいねん][日本|にほん]へ[行|い]きます。",
+        "en": "I'm going to Japan next year."
+      },
+      {
+        "jp": "[今年|ことし]は[雪|ゆき]が[多|おお]いです。",
+        "en": "There is a lot of snow this year."
+      }
+    ],
+    "lookalikes": [
+      "午",
+      "牛",
+      "半"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "時",
+    "keyword": "time",
+    "meanings": [
+      "time",
+      "hour",
+      "o'clock"
+    ],
+    "strokes": 10,
+    "on": [
+      "ジ"
+    ],
+    "kun": [
+      "とき"
+    ],
+    "origin": "日 (sun) + 寺 (temple, giving the sound ジ): the sun's movement, tracked by temple bells, marks the time.",
+    "parts": [
+      {
+        "c": "日",
+        "n": "sun"
+      },
+      {
+        "c": "寺",
+        "n": "temple"
+      }
+    ],
+    "story": "The sun moves past the temple and the monks ring the bell: it's TIME!",
+    "readingHook": "JI: \"Gee, look at the TIME!\"",
+    "readingTip": "For o'clock and in compounds it's ジ (三時, 時間); alone 'when/time' is とき (子どもの時). Note: 4 o'clock is よじ, 7 is しちじ, 9 is くじ.",
+    "vocab": [
+      {
+        "w": "時間",
+        "r": "じかん",
+        "m": "time; hours"
+      },
+      {
+        "w": "三時",
+        "r": "さんじ",
+        "m": "three o'clock"
+      },
+      {
+        "w": "時計",
+        "r": "とけい",
+        "m": "clock, watch",
+        "irr": true
+      },
+      {
+        "w": "時々",
+        "r": "ときどき",
+        "m": "sometimes"
+      },
+      {
+        "w": "時",
+        "r": "とき",
+        "m": "time, when"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[今|いま][何時|なんじ]ですか。",
+        "en": "What time is it now?"
+      },
+      {
+        "jp": "[時々|ときどき][友|とも]だちと[映画|えいが]を[見|み]ます。",
+        "en": "I sometimes watch movies with friends."
+      }
+    ],
+    "lookalikes": [
+      "持",
+      "特",
+      "待"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "分",
+    "keyword": "minute",
+    "meanings": [
+      "minute",
+      "part",
+      "divide",
+      "understand"
+    ],
+    "strokes": 4,
+    "on": [
+      "フン",
+      "ブン",
+      "ブ"
+    ],
+    "kun": [
+      "わ.かる",
+      "わ.ける"
+    ],
+    "origin": "八 (two parts splitting apart) over 刀 (knife): a knife cutting something in two, to divide.",
+    "parts": [
+      {
+        "c": "八",
+        "n": "eight / split"
+      },
+      {
+        "c": "刀",
+        "n": "knife"
+      }
+    ],
+    "story": "A knife slices the hour into pieces, and each piece is a MINUTE. Once it's divided up, you finally understand it.",
+    "readingHook": "FUN: every MINUTE of this is FUN! WAKARU: \"Wacky? Ah, rule!\" now I understand.",
+    "readingTip": "Minutes are フン but shift to プン after 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん) and stay ふん after 2, 5, 7, 9 (にふん, ごふん); 'part' compounds use ブン (自分), and 'understand' is わかる.",
+    "vocab": [
+      {
+        "w": "五分",
+        "r": "ごふん",
+        "m": "five minutes"
+      },
+      {
+        "w": "一分",
+        "r": "いっぷん",
+        "m": "one minute"
+      },
+      {
+        "w": "分かる",
+        "r": "わかる",
+        "m": "to understand"
+      },
+      {
+        "w": "自分",
+        "r": "じぶん",
+        "m": "oneself"
+      },
+      {
+        "w": "半分",
+        "r": "はんぶん",
+        "m": "half"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[駅|えき]まで[歩|ある]いて[十分|じゅっぷん]です。",
+        "en": "It's ten minutes on foot to the station."
+      },
+      {
+        "jp": "すみません、[分|わ]かりません。",
+        "en": "Sorry, I don't understand."
+      }
+    ],
+    "lookalikes": [
+      "今",
+      "公",
+      "八"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "半",
+    "keyword": "half",
+    "meanings": [
+      "half",
+      "half past",
+      "middle"
+    ],
+    "strokes": 5,
+    "on": [
+      "ハン"
+    ],
+    "kun": [
+      "なか.ば"
+    ],
+    "origin": "Originally 八 (to split) over 牛 (cow): a cow split down the middle into two halves.",
+    "parts": [
+      {
+        "c": "丷",
+        "n": "split (八)"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      },
+      {
+        "c": "丨",
+        "n": "line down the middle"
+      }
+    ],
+    "story": "One vertical line cuts straight through the middle: everything is split exactly in HALF, left and right.",
+    "readingHook": "HAN: half a HAMburger.",
+    "readingTip": "Almost always ハン: after a time it means 'half past' (三時半 さんじはん), and it appears in 半分 and 半年.",
+    "vocab": [
+      {
+        "w": "三時半",
+        "r": "さんじはん",
+        "m": "half past three"
+      },
+      {
+        "w": "半分",
+        "r": "はんぶん",
+        "m": "half"
+      },
+      {
+        "w": "半年",
+        "r": "はんとし",
+        "m": "half a year"
+      },
+      {
+        "w": "半日",
+        "r": "はんにち",
+        "m": "half a day"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[毎朝|まいあさ][七時半|しちじはん]に[起|お]きます。",
+        "en": "I get up at seven-thirty every morning."
+      },
+      {
+        "jp": "ケーキを[半分|はんぶん]ください。",
+        "en": "Please give me half of the cake."
+      }
+    ],
+    "lookalikes": [
+      "平",
+      "羊",
+      "午",
+      "年"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "今",
+    "keyword": "now",
+    "meanings": [
+      "now",
+      "this (current)"
+    ],
+    "strokes": 4,
+    "on": [
+      "コン",
+      "キン"
+    ],
+    "kun": [
+      "いま"
+    ],
+    "origin": "The ancient form shows a lid or roof closing over something, gathering things into one present moment; the exact origin is debated.",
+    "parts": [
+      {
+        "c": "人",
+        "n": "roof (person-hat)"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "フ",
+        "n": "hook"
+      }
+    ],
+    "story": "Under one roof a single hook snaps shut: the past and future are locked out, only NOW is left.",
+    "readingHook": "IMA: \"I'm a\" here NOW!",
+    "readingTip": "Alone it's いま; in compounds like 今週 and 今晩 it's コン; learn 今日 (きょう) and 今年 (ことし) as special readings.",
+    "vocab": [
+      {
+        "w": "今",
+        "r": "いま",
+        "m": "now"
+      },
+      {
+        "w": "今日",
+        "r": "きょう",
+        "m": "today",
+        "irr": true
+      },
+      {
+        "w": "今年",
+        "r": "ことし",
+        "m": "this year",
+        "irr": true
+      },
+      {
+        "w": "今週",
+        "r": "こんしゅう",
+        "m": "this week"
+      },
+      {
+        "w": "今晩",
+        "r": "こんばん",
+        "m": "tonight"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[今|いま]、[何|なに]をしていますか。",
+        "en": "What are you doing now?"
+      },
+      {
+        "jp": "[今晩|こんばん]は[家|いえ]で[晩|ばん]ごはんを[食|た]べます。",
+        "en": "Tonight I'll eat dinner at home."
+      }
+    ],
+    "lookalikes": [
+      "会",
+      "令",
+      "分"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "週",
+    "keyword": "week",
+    "meanings": [
+      "week"
+    ],
+    "strokes": 11,
+    "on": [
+      "シュウ"
+    ],
+    "kun": [],
+    "origin": "辶 (movement) + 周 (circuit, going around, also the sound シュウ): a cycle of days going round, a week.",
+    "parts": [
+      {
+        "c": "辶",
+        "n": "road / movement"
+      },
+      {
+        "c": "周",
+        "n": "circuit, around"
+      }
+    ],
+    "story": "You walk the road all the way around the circuit and end up back at Monday: one WEEK done.",
+    "readingHook": "SHUU: \"Shoo!\" another WEEK flies by.",
+    "readingTip": "Always シュウ, used in compounds: 今週, 来週, 先週, 毎週; count weeks with 〜週間 (一週間).",
+    "vocab": [
+      {
+        "w": "今週",
+        "r": "こんしゅう",
+        "m": "this week"
+      },
+      {
+        "w": "来週",
+        "r": "らいしゅう",
+        "m": "next week"
+      },
+      {
+        "w": "先週",
+        "r": "せんしゅう",
+        "m": "last week"
+      },
+      {
+        "w": "毎週",
+        "r": "まいしゅう",
+        "m": "every week"
+      },
+      {
+        "w": "週末",
+        "r": "しゅうまつ",
+        "m": "weekend"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[来週|らいしゅう]の[月曜日|げつようび]にテストがあります。",
+        "en": "There's a test next Monday."
+      },
+      {
+        "jp": "[週末|しゅうまつ]は[何|なに]をしますか。",
+        "en": "What will you do on the weekend?"
+      }
+    ],
+    "lookalikes": [
+      "道",
+      "遠",
+      "近"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "毎",
+    "keyword": "every",
+    "meanings": [
+      "every",
+      "each"
+    ],
+    "strokes": 6,
+    "on": [
+      "マイ"
+    ],
+    "kun": [],
+    "origin": "Originally a woman (母-like shape) wearing an ornate hairpin; the character was borrowed for its sound to mean 'every'.",
+    "parts": [
+      {
+        "c": "𠂉",
+        "n": "hairpin"
+      },
+      {
+        "c": "母",
+        "n": "mother (shape)"
+      }
+    ],
+    "story": "Mom puts on her hairpin EVERY single morning, no exceptions.",
+    "readingHook": "MAI: \"MY routine!\" Same thing EVERY day.",
+    "readingTip": "Always マイ at N5, prefixed to time words: 毎日, 毎週, 毎朝, 毎年 (まいとし or まいねん).",
+    "vocab": [
+      {
+        "w": "毎日",
+        "r": "まいにち",
+        "m": "every day"
+      },
+      {
+        "w": "毎週",
+        "r": "まいしゅう",
+        "m": "every week"
+      },
+      {
+        "w": "毎朝",
+        "r": "まいあさ",
+        "m": "every morning"
+      },
+      {
+        "w": "毎晩",
+        "r": "まいばん",
+        "m": "every night"
+      },
+      {
+        "w": "毎年",
+        "r": "まいとし",
+        "m": "every year"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[毎日|まいにち][日本語|にほんご]を[勉強|べんきょう]します。",
+        "en": "I study Japanese every day."
+      },
+      {
+        "jp": "[毎週|まいしゅう][土曜日|どようび]にテニスをします。",
+        "en": "I play tennis every Saturday."
+      }
+    ],
+    "lookalikes": [
+      "母",
+      "海"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "午",
+    "keyword": "noon",
+    "meanings": [
+      "noon",
+      "sign of the horse"
+    ],
+    "strokes": 4,
+    "on": [
+      "ゴ"
+    ],
+    "kun": [],
+    "origin": "A pictograph of a pestle, borrowed for the Horse of the zodiac; the Hour of the Horse (11am to 1pm) is noon.",
+    "parts": [
+      {
+        "c": "𠂉",
+        "n": "slash on top"
+      },
+      {
+        "c": "十",
+        "n": "ten"
+      }
+    ],
+    "story": "A tall pestle stands straight up, casting no shadow at all: it must be NOON.",
+    "readingHook": "GO: at NOON, GO to lunch!",
+    "readingTip": "Always ゴ: 午前 (a.m., before noon) and 午後 (p.m., after noon) go before the time: 午後三時.",
+    "vocab": [
+      {
+        "w": "午前",
+        "r": "ごぜん",
+        "m": "a.m., morning"
+      },
+      {
+        "w": "午後",
+        "r": "ごご",
+        "m": "p.m., afternoon"
+      },
+      {
+        "w": "午前中",
+        "r": "ごぜんちゅう",
+        "m": "all morning, before noon"
+      },
+      {
+        "w": "正午",
+        "r": "しょうご",
+        "m": "noon (exactly)"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[午後|ごご][三時|さんじ]に[会|あ]いましょう。",
+        "en": "Let's meet at 3 p.m."
+      },
+      {
+        "jp": "[午前中|ごぜんちゅう]は[家|いえ]にいます。",
+        "en": "I'll be at home all morning."
+      }
+    ],
+    "lookalikes": [
+      "牛",
+      "年",
+      "干"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "曜",
+    "keyword": "weekday",
+    "meanings": [
+      "day of the week",
+      "shine"
+    ],
+    "strokes": 18,
+    "on": [
+      "ヨウ"
+    ],
+    "kun": [],
+    "origin": "日 (sun) + 翟 (a pheasant with bright feathers, giving the sound): shining bodies in the sky, after which the days of the week are named.",
+    "parts": [
+      {
+        "c": "日",
+        "n": "sun"
+      },
+      {
+        "c": "羽",
+        "n": "feathers"
+      },
+      {
+        "c": "隹",
+        "n": "bird"
+      }
+    ],
+    "story": "A bird with shining feathers flies past the sun, a different planet each day, naming every WEEKDAY.",
+    "readingHook": "YOU: \"YO! What WEEKDAY is it?\" (よう)",
+    "readingTip": "Always ヨウ and almost always in 〜曜日 (ようび): 月曜日, 日曜日, 何曜日.",
+    "vocab": [
+      {
+        "w": "曜日",
+        "r": "ようび",
+        "m": "day of the week"
+      },
+      {
+        "w": "日曜日",
+        "r": "にちようび",
+        "m": "Sunday"
+      },
+      {
+        "w": "月曜日",
+        "r": "げつようび",
+        "m": "Monday"
+      },
+      {
+        "w": "金曜日",
+        "r": "きんようび",
+        "m": "Friday"
+      },
+      {
+        "w": "何曜日",
+        "r": "なんようび",
+        "m": "what day of the week"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[今日|きょう]は[何曜日|なんようび]ですか。",
+        "en": "What day of the week is it today?"
+      },
+      {
+        "jp": "[金曜日|きんようび]の[夜|よる]、[友|とも]だちと[飲|の]みます。",
+        "en": "I'll go drinking with friends on Friday night."
+      }
+    ],
+    "lookalikes": [],
+    "group": "time"
+  },
+  {
+    "k": "間",
+    "keyword": "interval",
+    "meanings": [
+      "interval",
+      "between",
+      "space",
+      "time span"
+    ],
+    "strokes": 12,
+    "on": [
+      "カン",
+      "ケン"
+    ],
+    "kun": [
+      "あいだ",
+      "ま"
+    ],
+    "origin": "門 (gate) + 日 (sun; originally 月, moon): light shining through the gap between the gate doors.",
+    "parts": [
+      {
+        "c": "門",
+        "n": "gate"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      }
+    ],
+    "story": "Sunlight peeks through the gap BETWEEN two gate doors: the space, the INTERVAL, in between.",
+    "readingHook": "KAN: \"CAN I squeeze in BETWEEN?\" AIDA: \"I'd ah…\" sit between you.",
+    "readingTip": "In time spans it's カン (時間, 一週間); alone 'between' is あいだ; in 人間 it's ゲン and in 間に合う it's ま.",
+    "vocab": [
+      {
+        "w": "時間",
+        "r": "じかん",
+        "m": "time; hours"
+      },
+      {
+        "w": "一週間",
+        "r": "いっしゅうかん",
+        "m": "one week (span)"
+      },
+      {
+        "w": "間",
+        "r": "あいだ",
+        "m": "between, during"
+      },
+      {
+        "w": "人間",
+        "r": "にんげん",
+        "m": "human being"
+      },
+      {
+        "w": "間に合う",
+        "r": "まにあう",
+        "m": "to be in time"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[毎日|まいにち][二時間|にじかん][勉強|べんきょう]します。",
+        "en": "I study for two hours every day."
+      },
+      {
+        "jp": "[銀行|ぎんこう]は[駅|えき]と[本屋|ほんや]の[間|あいだ]にあります。",
+        "en": "The bank is between the station and the bookstore."
+      }
+    ],
+    "lookalikes": [
+      "聞",
+      "問",
+      "門",
+      "開"
+    ],
+    "group": "time"
+  },
+  {
+    "k": "本",
+    "keyword": "book",
+    "meanings": [
+      "book",
+      "origin",
+      "main",
+      "counter for long objects"
+    ],
+    "strokes": 5,
+    "on": [
+      "ホン"
+    ],
+    "kun": [
+      "もと"
+    ],
+    "origin": "木 (tree) with a mark at the bottom pointing to the root: root, origin; later 'main', 'true', and 'book'.",
+    "parts": [
+      {
+        "c": "木",
+        "n": "tree"
+      },
+      {
+        "c": "一",
+        "n": "one (mark at the root)"
+      }
+    ],
+    "story": "A line marks the root of the tree, the source of all paper: and paper becomes a BOOK.",
+    "readingHook": "HON: \"HONey, read me a BOOK.\"",
+    "readingTip": "Almost always ホン: 本 (book), 日本 (Japan), 本当; as a counter for long things it changes: いっぽん, にほん, さんぼん.",
+    "vocab": [
+      {
+        "w": "本",
+        "r": "ほん",
+        "m": "book"
+      },
+      {
+        "w": "日本",
+        "r": "にほん",
+        "m": "Japan"
+      },
+      {
+        "w": "本当",
+        "r": "ほんとう",
+        "m": "true, real"
+      },
+      {
+        "w": "本屋",
+        "r": "ほんや",
+        "m": "bookstore"
+      },
+      {
+        "w": "一本",
+        "r": "いっぽん",
+        "m": "one (long object)"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[図書館|としょかん]で[本|ほん]を[借|か]りました。",
+        "en": "I borrowed a book at the library."
+      },
+      {
+        "jp": "ビールを[二本|にほん]ください。",
+        "en": "Two bottles of beer, please."
+      }
+    ],
+    "lookalikes": [
+      "木",
+      "休",
+      "体",
+      "未"
+    ],
+    "group": "school"
+  },
+  {
+    "k": "学",
+    "keyword": "study",
+    "meanings": [
+      "study",
+      "learning",
+      "science"
+    ],
+    "strokes": 8,
+    "on": [
+      "ガク"
+    ],
+    "kun": [
+      "まな.ぶ"
+    ],
+    "origin": "Simplified from 學: two hands guiding a child (子) under a roof, a house of learning.",
+    "parts": [
+      {
+        "c": "⺍",
+        "n": "sparkle / hands"
+      },
+      {
+        "c": "冖",
+        "n": "cover / roof"
+      },
+      {
+        "c": "子",
+        "n": "child"
+      }
+    ],
+    "story": "A child sits under a roof while ideas sparkle above their head: that's what it looks like to STUDY.",
+    "readingHook": "GAKU: \"GAWK, you!\" gawking at the books you must STUDY.",
+    "readingTip": "In compounds it's ガク (学生, 大学) and becomes ガッ before こう (学校 がっこう); the verb 'to learn' is まなぶ.",
+    "vocab": [
+      {
+        "w": "学生",
+        "r": "がくせい",
+        "m": "student"
+      },
+      {
+        "w": "大学",
+        "r": "だいがく",
+        "m": "university"
+      },
+      {
+        "w": "学校",
+        "r": "がっこう",
+        "m": "school"
+      },
+      {
+        "w": "留学生",
+        "r": "りゅうがくせい",
+        "m": "international student"
+      },
+      {
+        "w": "学ぶ",
+        "r": "まなぶ",
+        "m": "to learn"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "わたしは[学生|がくせい]です。",
+        "en": "I am a student."
+      },
+      {
+        "jp": "[大学|だいがく]で[日本語|にほんご]を[勉強|べんきょう]しています。",
+        "en": "I'm studying Japanese at university."
+      }
+    ],
+    "lookalikes": [
+      "字",
+      "子",
+      "覚"
+    ],
+    "group": "school"
+  },
+  {
+    "k": "校",
+    "keyword": "school",
+    "meanings": [
+      "school",
+      "proofreading"
+    ],
+    "strokes": 10,
+    "on": [
+      "コウ"
+    ],
+    "kun": [],
+    "origin": "木 (wood) + 交 (cross, giving the sound コウ): crossed wooden beams, a fence or enclosure; later a building for teaching.",
+    "parts": [
+      {
+        "c": "木",
+        "n": "tree / wood"
+      },
+      {
+        "c": "交",
+        "n": "cross, mix"
+      }
+    ],
+    "story": "Wooden beams crossed into a fence around the playground, where kids mix and mingle: that's SCHOOL.",
+    "readingHook": "KOU: KOH-ld classroom in an old SCHOOL.",
+    "readingTip": "Always コウ, in compounds: 学校, 高校, 校長, and the school-type words 小学校/中学校.",
+    "vocab": [
+      {
+        "w": "学校",
+        "r": "がっこう",
+        "m": "school"
+      },
+      {
+        "w": "高校",
+        "r": "こうこう",
+        "m": "high school"
+      },
+      {
+        "w": "小学校",
+        "r": "しょうがっこう",
+        "m": "elementary school"
+      },
+      {
+        "w": "中学校",
+        "r": "ちゅうがっこう",
+        "m": "junior high school"
+      },
+      {
+        "w": "校長",
+        "r": "こうちょう",
+        "m": "principal"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[学校|がっこう]は[八時半|はちじはん]に[始|はじ]まります。",
+        "en": "School starts at eight-thirty."
+      },
+      {
+        "jp": "[弟|おとうと]は[高校|こうこう]に[行|い]っています。",
+        "en": "My younger brother goes to high school."
+      }
+    ],
+    "lookalikes": [
+      "交",
+      "林",
+      "枚"
+    ],
+    "group": "school"
+  },
+  {
+    "k": "先",
+    "keyword": "ahead",
+    "meanings": [
+      "ahead",
+      "previous",
+      "first",
+      "tip"
+    ],
+    "strokes": 6,
+    "on": [
+      "セン"
+    ],
+    "kun": [
+      "さき"
+    ],
+    "origin": "A foot (top part, ⺧) placed above a person's legs (儿): stepping out in front, going ahead.",
+    "parts": [
+      {
+        "c": "⺧",
+        "n": "foot stepping forward"
+      },
+      {
+        "c": "儿",
+        "n": "legs"
+      }
+    ],
+    "story": "One foot steps out in front of the legs: this person always goes AHEAD of everyone, like a teacher leading the way.",
+    "readingHook": "SEN: \"SENd me AHEAD!\" SAKI: \"Sake!\" first, before anything else.",
+    "readingTip": "In compounds it's セン (先生, 先週, 先月); alone 'ahead / first / tip' is さき (お先に).",
+    "vocab": [
+      {
+        "w": "先生",
+        "r": "せんせい",
+        "m": "teacher, doctor"
+      },
+      {
+        "w": "先週",
+        "r": "せんしゅう",
+        "m": "last week"
+      },
+      {
+        "w": "先月",
+        "r": "せんげつ",
+        "m": "last month"
+      },
+      {
+        "w": "先",
+        "r": "さき",
+        "m": "ahead, first, tip"
+      },
+      {
+        "w": "お先に",
+        "r": "おさきに",
+        "m": "(going) ahead of you"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "[田中先生|たなかせんせい]は[日本語|にほんご]の[先生|せんせい]です。",
+        "en": "Mr./Ms. Tanaka is a Japanese teacher."
+      },
+      {
+        "jp": "お[先|さき]にしつれいします。",
+        "en": "Excuse me for leaving before you."
+      }
+    ],
+    "lookalikes": [
+      "生",
+      "洗",
+      "光"
+    ],
+    "group": "school"
+  },
+  {
+    "k": "生",
+    "keyword": "life",
+    "meanings": [
+      "life",
+      "birth",
+      "raw",
+      "student"
+    ],
+    "strokes": 5,
+    "on": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun": [
+      "う.まれる",
+      "なま",
+      "い.きる"
+    ],
+    "origin": "A pictograph of a young sprout pushing up out of the ground (the bottom line): growth, birth, life.",
+    "parts": [
+      {
+        "c": "𠂉",
+        "n": "sprout tip"
+      },
+      {
+        "c": "土",
+        "n": "earth"
+      }
+    ],
+    "story": "A little sprout bursts up out of the earth: new LIFE is born, raw and fresh.",
+    "readingHook": "SEI: \"SAY hi!\" to every new LIFE, like your teacher (先生).",
+    "readingTip": "In people words it's セイ (先生, 学生); 'to be born' is うまれる; 'raw' is なま; in 誕生日 it's ジョウ (from ショウ). Learn the word, not the kanji alone.",
+    "vocab": [
+      {
+        "w": "先生",
+        "r": "せんせい",
+        "m": "teacher"
+      },
+      {
+        "w": "学生",
+        "r": "がくせい",
+        "m": "student"
+      },
+      {
+        "w": "生まれる",
+        "r": "うまれる",
+        "m": "to be born"
+      },
+      {
+        "w": "誕生日",
+        "r": "たんじょうび",
+        "m": "birthday"
+      },
+      {
+        "w": "生",
+        "r": "なま",
+        "m": "raw, live (unprocessed)"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "わたしは[東京|とうきょう]で[生|う]まれました。",
+        "en": "I was born in Tokyo."
+      },
+      {
+        "jp": "お[誕生日|たんじょうび]おめでとうございます！",
+        "en": "Happy birthday!"
+      }
+    ],
+    "lookalikes": [
+      "先",
+      "牛",
+      "主",
+      "王"
+    ],
+    "group": "school"
+  },
+  {
+    "k": "名",
+    "keyword": "name",
+    "meanings": [
+      "name",
+      "famous",
+      "counter for people (formal)"
+    ],
+    "strokes": 6,
+    "on": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kun": [
+      "な"
+    ],
+    "origin": "夕 (evening) + 口 (mouth): in the dark of evening you can't see faces, so you call out your NAME.",
+    "parts": [
+      {
+        "c": "夕",
+        "n": "evening"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ],
+    "story": "It's dark in the evening, so you open your mouth and shout your NAME so friends know who you are.",
+    "readingHook": "NA: \"NAmaste, my NAME is…\" MEI: \"MAY I know your NAME?\"",
+    "readingTip": "In 名前 it's な; in compounds like 有名 it's メイ; in 名字 (family name) it's ミョウ.",
+    "vocab": [
+      {
+        "w": "名前",
+        "r": "なまえ",
+        "m": "name"
+      },
+      {
+        "w": "有名",
+        "r": "ゆうめい",
+        "m": "famous"
+      },
+      {
+        "w": "名字",
+        "r": "みょうじ",
+        "m": "family name, surname"
+      },
+      {
+        "w": "三名",
+        "r": "さんめい",
+        "m": "three people (formal)"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "お[名前|なまえ]は[何|なん]ですか。",
+        "en": "What is your name?"
+      },
+      {
+        "jp": "[京都|きょうと]は[有名|ゆうめい]なまちです。",
+        "en": "Kyoto is a famous city."
+      }
+    ],
+    "lookalikes": [
+      "各",
+      "多",
+      "夕"
+    ],
+    "group": "school"
+  }
+]

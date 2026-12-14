@@ -1,0 +1,743 @@
+[
+  {
+    "k": "一",
+    "keyword": "one",
+    "meanings": ["one", "first", "single"],
+    "strokes": 1,
+    "on": ["イチ", "イツ"],
+    "kun": ["ひと", "ひと.つ"],
+    "origin": "A single horizontal stroke: a counting rod or tally mark standing for the number one.",
+    "parts": [],
+    "story": "Lay ONE chopstick flat on the table. That single line is the whole kanji: the simplest thing you will ever write.",
+    "readingHook": "ICHI — \"itchy\": one itchy mosquito bite. Kun: HITO-tsu — \"hit one\" thing.",
+    "readingTip": "Use ひと for native counting (一つ, 一人) and イチ for numbers, dates and compounds (一月, 一番).",
+    "vocab": [
+      { "w": "一つ", "r": "ひとつ", "m": "one (thing)" },
+      { "w": "一人", "r": "ひとり", "m": "one person; alone", "irr": true },
+      { "w": "一月", "r": "いちがつ", "m": "January" },
+      { "w": "一日", "r": "ついたち", "m": "1st day of the month", "irr": true },
+      { "w": "一番", "r": "いちばん", "m": "number one; the most" }
+    ],
+    "sentences": [
+      { "jp": "りんごを[一|ひと]つください。", "en": "One apple, please." },
+      { "jp": "[一人|ひとり]で[来|き]ました。", "en": "I came alone." }
+    ],
+    "lookalikes": ["二"],
+    "group": "numbers"
+  },
+  {
+    "k": "二",
+    "keyword": "two",
+    "meanings": ["two", "second"],
+    "strokes": 2,
+    "on": ["ニ"],
+    "kun": ["ふた", "ふた.つ"],
+    "origin": "Two horizontal strokes: a tally of two counting rods.",
+    "parts": [{ "c": "一", "n": "one" }],
+    "story": "Take ONE (一) and stack another on top: TWO lines. The top one is shorter, like a little sibling standing on a big one's shoulders.",
+    "readingHook": "NI — \"knee\": you have two knees. Kun: FUTA-tsu — \"food, ta!\" two portions.",
+    "readingTip": "Use ふた for native counting (二つ, 二人) and ニ for numbers and dates (二月, 二十).",
+    "vocab": [
+      { "w": "二つ", "r": "ふたつ", "m": "two (things)" },
+      { "w": "二人", "r": "ふたり", "m": "two people", "irr": true },
+      { "w": "二月", "r": "にがつ", "m": "February" },
+      { "w": "二日", "r": "ふつか", "m": "2nd day of the month; two days", "irr": true },
+      { "w": "二十", "r": "にじゅう", "m": "twenty" }
+    ],
+    "sentences": [
+      { "jp": "コーヒーを[二|ふた]つください。", "en": "Two coffees, please." },
+      { "jp": "[二人|ふたり]で[食|た]べましょう。", "en": "Let's eat together, the two of us." }
+    ],
+    "lookalikes": ["三", "一"],
+    "group": "numbers"
+  },
+  {
+    "k": "三",
+    "keyword": "three",
+    "meanings": ["three", "third"],
+    "strokes": 3,
+    "on": ["サン"],
+    "kun": ["み", "み.つ"],
+    "origin": "Three horizontal strokes: a tally of three counting rods.",
+    "parts": [{ "c": "一", "n": "one" }, { "c": "二", "n": "two" }],
+    "story": "TWO (二) plus ONE (一) makes THREE lines, stacked like a short-long-longer pancake pile.",
+    "readingHook": "SAN — \"sun\": three suns blazing in the sky. Kun: MITTSU — \"mittens\" for three hands.",
+    "readingTip": "Use サン for numbers and dates; み/みっ for native counting (三つ, 三日). Sound change: 三百 = さんびゃく, 三千 = さんぜん.",
+    "vocab": [
+      { "w": "三つ", "r": "みっつ", "m": "three (things)" },
+      { "w": "三人", "r": "さんにん", "m": "three people" },
+      { "w": "三月", "r": "さんがつ", "m": "March" },
+      { "w": "三日", "r": "みっか", "m": "3rd day of the month; three days" },
+      { "w": "三百", "r": "さんびゃく", "m": "three hundred (ひゃく → びゃく)" }
+    ],
+    "sentences": [
+      { "jp": "[三時|さんじ]に[会|あ]いましょう。", "en": "Let's meet at three o'clock." },
+      { "jp": "これは[三百円|さんびゃくえん]です。", "en": "This is 300 yen." }
+    ],
+    "lookalikes": ["二", "川"],
+    "group": "numbers"
+  },
+  {
+    "k": "四",
+    "keyword": "four",
+    "meanings": ["four", "fourth"],
+    "strokes": 5,
+    "on": ["シ"],
+    "kun": ["よ", "よ.つ", "よん"],
+    "origin": "Four was first written as four lines (亖); this shape, once a mouth with breath coming out, was borrowed for its sound.",
+    "parts": [{ "c": "囗", "n": "enclosure / box" }, { "c": "儿", "n": "legs" }],
+    "story": "A box with FOUR walls, and someone's legs (儿) are crammed inside. Four walls, four corners, no way out.",
+    "readingHook": "YON — \"yawn\": four o'clock, everyone yawns. SHI sounds like death, so people prefer よん.",
+    "readingTip": "Usually よん (四百, 四人 = よにん); four o'clock is よじ; only 四月 keeps し (しがつ).",
+    "vocab": [
+      { "w": "四つ", "r": "よっつ", "m": "four (things)" },
+      { "w": "四時", "r": "よじ", "m": "four o'clock (not しじ)", "irr": true },
+      { "w": "四月", "r": "しがつ", "m": "April" },
+      { "w": "四人", "r": "よにん", "m": "four people" },
+      { "w": "四百", "r": "よんひゃく", "m": "four hundred" }
+    ],
+    "sentences": [
+      { "jp": "[四時|よじ]にかえります。", "en": "I'll go home at four." },
+      { "jp": "[四月|しがつ]に[日本|にほん]へ[行|い]きます。", "en": "I'm going to Japan in April." }
+    ],
+    "lookalikes": ["西"],
+    "group": "numbers"
+  },
+  {
+    "k": "五",
+    "keyword": "five",
+    "meanings": ["five", "fifth"],
+    "strokes": 4,
+    "on": ["ゴ"],
+    "kun": ["いつ", "いつ.つ"],
+    "origin": "Ancient form was an X between two horizontal lines; used for five from the earliest records, later stylized into this shape.",
+    "parts": [{ "c": "二", "n": "two (top and bottom lines)" }],
+    "story": "Between two lines (二) sits a squashed X, like a hand pressed flat: FIVE fingers spread on a table.",
+    "readingHook": "GO — \"go!\": high-five, then GO!",
+    "readingTip": "Almost always ゴ (五月, 五百 = ごひゃく); いつ only in native counting (五つ, 五日).",
+    "vocab": [
+      { "w": "五つ", "r": "いつつ", "m": "five (things)" },
+      { "w": "五月", "r": "ごがつ", "m": "May" },
+      { "w": "五人", "r": "ごにん", "m": "five people" },
+      { "w": "五日", "r": "いつか", "m": "5th day of the month; five days" },
+      { "w": "五百円", "r": "ごひゃくえん", "m": "500 yen" }
+    ],
+    "sentences": [
+      { "jp": "[五人|ごにん]で[来|き]ました。", "en": "Five of us came." },
+      { "jp": "[五月|ごがつ][五日|いつか]は[休|やす]みです。", "en": "May 5th is a holiday." }
+    ],
+    "lookalikes": [],
+    "group": "numbers"
+  },
+  {
+    "k": "六",
+    "keyword": "six",
+    "meanings": ["six", "sixth"],
+    "strokes": 4,
+    "on": ["ロク"],
+    "kun": ["む", "む.つ", "むい"],
+    "origin": "Originally a drawing of a hut or roofed shelter, borrowed for its sound to write six.",
+    "parts": [{ "c": "亠", "n": "lid / top hat" }, { "c": "八", "n": "eight (legs)" }],
+    "story": "A man in a top hat (亠) walks on two splayed legs (八). He tips the hat SIX times to every lady he passes.",
+    "readingHook": "ROKU — \"rock\": six rocks in a row.",
+    "readingTip": "Usually ロク (六月, 六時); before ひゃく it becomes ろっ: 六百 = ろっぴゃく. む in native counting (六つ, 六日 = むいか).",
+    "vocab": [
+      { "w": "六つ", "r": "むっつ", "m": "six (things)" },
+      { "w": "六月", "r": "ろくがつ", "m": "June" },
+      { "w": "六時", "r": "ろくじ", "m": "six o'clock" },
+      { "w": "六百", "r": "ろっぴゃく", "m": "six hundred (ろく+ひゃく → ろっぴゃく)" },
+      { "w": "六日", "r": "むいか", "m": "6th day of the month; six days" }
+    ],
+    "sentences": [
+      { "jp": "[六時|ろくじ]にばんごはんを[食|た]べます。", "en": "I eat dinner at six." },
+      { "jp": "これは[六百円|ろっぴゃくえん]です。", "en": "This is 600 yen." }
+    ],
+    "lookalikes": ["八"],
+    "group": "numbers"
+  },
+  {
+    "k": "七",
+    "keyword": "seven",
+    "meanings": ["seven", "seventh"],
+    "strokes": 2,
+    "on": ["シチ"],
+    "kun": ["なな", "なな.つ", "なの"],
+    "origin": "Originally a cross showing something cut through (the ancestor of 切 'cut'), borrowed for its sound to write seven.",
+    "parts": [],
+    "story": "Flip a 7 upside down and add a crossbar: SEVEN in kanji is literally a 7 lying on its back with a hook tail.",
+    "readingHook": "NANA — \"nana\": Grandma (nana) has seven cats.",
+    "readingTip": "なな is safest when counting (七人 = ななにん, 七百); but months and hours use しち: 七月, 七時.",
+    "vocab": [
+      { "w": "七つ", "r": "ななつ", "m": "seven (things)" },
+      { "w": "七月", "r": "しちがつ", "m": "July" },
+      { "w": "七時", "r": "しちじ", "m": "seven o'clock" },
+      { "w": "七日", "r": "なのか", "m": "7th day of the month; seven days" },
+      { "w": "七夕", "r": "たなばた", "m": "Star Festival (July 7)", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "[七時|しちじ]に[会社|かいしゃ]へ[行|い]きます。", "en": "I go to the office at seven." },
+      { "jp": "[七月|しちがつ][七日|なのか]は[七夕|たなばた]です。", "en": "July 7th is Tanabata." }
+    ],
+    "lookalikes": ["十"],
+    "group": "numbers"
+  },
+  {
+    "k": "八",
+    "keyword": "eight",
+    "meanings": ["eight", "eighth"],
+    "strokes": 2,
+    "on": ["ハチ"],
+    "kun": ["や", "や.つ", "よう"],
+    "origin": "Two strokes pulling apart, originally meaning 'divide' (still seen in 分), borrowed for eight.",
+    "parts": [],
+    "story": "Two strokes spread apart like the bottom of a mountain or a pair of open legs. Mt. Fuji's slopes: lucky EIGHT, widening toward the future.",
+    "readingHook": "HACHI — \"hachoo!\": eight sneezes in a row.",
+    "readingTip": "Usually ハチ; before ひゃく/せん it becomes はっ: 八百 = はっぴゃく, 八千 = はっせん. Native: 八つ (やっつ), 八日 (ようか).",
+    "vocab": [
+      { "w": "八つ", "r": "やっつ", "m": "eight (things)" },
+      { "w": "八月", "r": "はちがつ", "m": "August" },
+      { "w": "八時", "r": "はちじ", "m": "eight o'clock" },
+      { "w": "八百", "r": "はっぴゃく", "m": "eight hundred (はち+ひゃく → はっぴゃく)" },
+      { "w": "八日", "r": "ようか", "m": "8th day of the month; eight days" }
+    ],
+    "sentences": [
+      { "jp": "[八時|はちじ]に[学校|がっこう]へ[行|い]きます。", "en": "I go to school at eight." },
+      { "jp": "これは[八百円|はっぴゃくえん]です。", "en": "This is 800 yen." }
+    ],
+    "lookalikes": ["人", "入"],
+    "group": "numbers"
+  },
+  {
+    "k": "九",
+    "keyword": "nine",
+    "meanings": ["nine", "ninth"],
+    "strokes": 2,
+    "on": ["キュウ", "ク"],
+    "kun": ["ここの", "ここの.つ"],
+    "origin": "Usually explained as a bent arm or hook; the original meaning is debated, and it was borrowed for its sound to write nine.",
+    "parts": [],
+    "story": "An arm bent at the elbow, hooking around a corner. It's one short of ten, so it's stretching hard to reach: NINE.",
+    "readingHook": "KYUU — \"cue\": a pool cue sinks the nine ball.",
+    "readingTip": "Usually きゅう (九人, 九百 = きゅうひゃく), but く for months and hours: 九月 (くがつ), 九時 (くじ).",
+    "vocab": [
+      { "w": "九つ", "r": "ここのつ", "m": "nine (things)" },
+      { "w": "九月", "r": "くがつ", "m": "September" },
+      { "w": "九時", "r": "くじ", "m": "nine o'clock" },
+      { "w": "九百", "r": "きゅうひゃく", "m": "nine hundred" },
+      { "w": "九日", "r": "ここのか", "m": "9th day of the month; nine days" }
+    ],
+    "sentences": [
+      { "jp": "[九時|くじ]にねます。", "en": "I go to bed at nine." },
+      { "jp": "[九月|くがつ]に[日本|にほん]へ[来|き]ました。", "en": "I came to Japan in September." }
+    ],
+    "lookalikes": [],
+    "group": "numbers"
+  },
+  {
+    "k": "十",
+    "keyword": "ten",
+    "meanings": ["ten", "tenth"],
+    "strokes": 2,
+    "on": ["ジュウ", "ジッ"],
+    "kun": ["とお", "と"],
+    "origin": "Ancient form was a vertical line with a knot or dot in the middle; the dot later stretched into a crossbar.",
+    "parts": [],
+    "story": "A plus sign: you've added up all your fingers and got TEN. Cross your two index fingers and you've written it.",
+    "readingHook": "JUU — \"jewel\": ten shiny jewels.",
+    "readingTip": "Usually じゅう; before p/s/t sounds it shortens to じゅっ/じっ (十分 = じゅっぷん). Native: 十 (とお), 十日 (とおか).",
+    "vocab": [
+      { "w": "十", "r": "じゅう", "m": "ten" },
+      { "w": "十月", "r": "じゅうがつ", "m": "October" },
+      { "w": "十日", "r": "とおか", "m": "10th day of the month; ten days" },
+      { "w": "十分", "r": "じゅっぷん", "m": "ten minutes (also じっぷん)" },
+      { "w": "十人", "r": "じゅうにん", "m": "ten people" }
+    ],
+    "sentences": [
+      { "jp": "[今|いま][十時|じゅうじ]です。", "en": "It's ten o'clock now." },
+      { "jp": "[十分|じゅっぷん]まってください。", "en": "Please wait ten minutes." }
+    ],
+    "lookalikes": ["千", "七", "土"],
+    "group": "numbers"
+  },
+  {
+    "k": "百",
+    "keyword": "hundred",
+    "meanings": ["hundred", "many"],
+    "strokes": 6,
+    "on": ["ヒャク"],
+    "kun": [],
+    "origin": "白 (white) used as the sound element, with 一 (one) on top to mark 'one hundred'.",
+    "parts": [{ "c": "一", "n": "one" }, { "c": "白", "n": "white" }],
+    "story": "ONE (一) on top of WHITE (白): one white hair for every year. Live to a HUNDRED and your head is all white.",
+    "readingHook": "HYAKU — \"hya-cool!\": a hundred is cool.",
+    "readingTip": "Always ヒャク, but it changes after some numbers: 三百 さんびゃく, 六百 ろっぴゃく, 八百 はっぴゃく.",
+    "vocab": [
+      { "w": "百", "r": "ひゃく", "m": "hundred" },
+      { "w": "百円", "r": "ひゃくえん", "m": "100 yen" },
+      { "w": "三百", "r": "さんびゃく", "m": "three hundred (sound change)" },
+      { "w": "六百", "r": "ろっぴゃく", "m": "six hundred (sound change)" },
+      { "w": "八百屋", "r": "やおや", "m": "greengrocer", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "これは[百円|ひゃくえん]です。", "en": "This is 100 yen." },
+      { "jp": "パンは[三百円|さんびゃくえん]です。", "en": "The bread is 300 yen." }
+    ],
+    "lookalikes": ["白"],
+    "group": "numbers"
+  },
+  {
+    "k": "千",
+    "keyword": "thousand",
+    "meanings": ["thousand"],
+    "strokes": 3,
+    "on": ["セン"],
+    "kun": ["ち"],
+    "origin": "人 (person) used as the sound element, with an extra stroke marking 'one thousand'.",
+    "parts": [{ "c": "ノ", "n": "slanted stroke" }, { "c": "十", "n": "ten" }],
+    "story": "TEN (十) wearing a slanted hat (ノ). Put a hat on ten and it puffs up a hundredfold into a THOUSAND.",
+    "readingHook": "SEN — \"sent\": I sent a thousand yen.",
+    "readingTip": "Always セン, but 三千 = さんぜん and 八千 = はっせん.",
+    "vocab": [
+      { "w": "千", "r": "せん", "m": "thousand" },
+      { "w": "千円", "r": "せんえん", "m": "1,000 yen" },
+      { "w": "三千", "r": "さんぜん", "m": "three thousand (せん → ぜん)" },
+      { "w": "八千", "r": "はっせん", "m": "eight thousand (はち → はっ)" }
+    ],
+    "sentences": [
+      { "jp": "[千円|せんえん]でおねがいします。", "en": "Here's 1,000 yen, please (paying)." },
+      { "jp": "このシャツは[三千円|さんぜんえん]です。", "en": "This shirt is 3,000 yen." }
+    ],
+    "lookalikes": ["十", "午"],
+    "group": "numbers"
+  },
+  {
+    "k": "万",
+    "keyword": "ten thousand",
+    "meanings": ["ten thousand", "myriad", "all"],
+    "strokes": 3,
+    "on": ["マン", "バン"],
+    "kun": [],
+    "origin": "Simplified form of 萬, originally a pictograph of a scorpion, borrowed for its sound to mean ten thousand.",
+    "parts": [{ "c": "一", "n": "one" }, { "c": "ノ", "n": "slanted stroke" }],
+    "story": "A lid (一) with a hooked leg kicking out: a scorpion whose nest holds TEN THOUSAND babies. Japanese counts big money in these.",
+    "readingHook": "MAN — \"man!\": \"Ten thousand yen? Man, that's pricey!\"",
+    "readingTip": "Japanese groups big numbers by 万, not by thousands: 10,000 = 一万 (いちまん), 100,000 = 十万. Always say the 一.",
+    "vocab": [
+      { "w": "一万", "r": "いちまん", "m": "ten thousand" },
+      { "w": "一万円", "r": "いちまんえん", "m": "10,000 yen" },
+      { "w": "十万", "r": "じゅうまん", "m": "one hundred thousand" },
+      { "w": "百万", "r": "ひゃくまん", "m": "one million" }
+    ],
+    "sentences": [
+      { "jp": "[一万円|いちまんえん]しかありません。", "en": "I only have 10,000 yen." },
+      { "jp": "このとけいは[二万円|にまんえん]でした。", "en": "This watch was 20,000 yen." }
+    ],
+    "lookalikes": [],
+    "group": "numbers"
+  },
+  {
+    "k": "円",
+    "keyword": "yen",
+    "meanings": ["yen", "circle", "round"],
+    "strokes": 4,
+    "on": ["エン"],
+    "kun": ["まる.い"],
+    "origin": "Simplified from 圓 'round'; Japan's round coins gave the currency its name.",
+    "parts": [{ "c": "冂", "n": "frame / box" }],
+    "story": "A cash register frame (冂) with a coin slot inside. Ring it up: every price in Japan ends in YEN.",
+    "readingHook": "EN — the \"en\" in yen. Prices end in -えん.",
+    "readingTip": "Almost always エン after a number (百円, 千円); まるい (round) is usually written 丸い.",
+    "vocab": [
+      { "w": "円", "r": "えん", "m": "yen" },
+      { "w": "百円", "r": "ひゃくえん", "m": "100 yen" },
+      { "w": "千円", "r": "せんえん", "m": "1,000 yen" },
+      { "w": "一万円", "r": "いちまんえん", "m": "10,000 yen" }
+    ],
+    "sentences": [
+      { "jp": "ぜんぶで[五百円|ごひゃくえん]です。", "en": "That's 500 yen in total." },
+      { "jp": "この[本|ほん]は[千円|せんえん]です。", "en": "This book is 1,000 yen." }
+    ],
+    "lookalikes": [],
+    "group": "numbers"
+  },
+  {
+    "k": "日",
+    "keyword": "sun",
+    "meanings": ["sun", "day", "Japan"],
+    "strokes": 4,
+    "on": ["ニチ", "ジツ"],
+    "kun": ["ひ", "び", "か"],
+    "origin": "A pictograph of the sun: a circle with a dot in the middle, squared off by the brush.",
+    "parts": [],
+    "story": "A square window with one bar across the middle: the SUN peeking through it every day.",
+    "readingHook": "NICHI — \"nichi-nichi\": the sun rises \"each-y each-y\" day.",
+    "readingTip": "Alone it's ひ (day/sun); in compounds like 日本 and 毎日 it's ニチ/ニ; dates use か (二日 = ふつか).",
+    "vocab": [
+      { "w": "日本", "r": "にほん", "m": "Japan" },
+      { "w": "毎日", "r": "まいにち", "m": "every day" },
+      { "w": "日曜日", "r": "にちようび", "m": "Sunday" },
+      { "w": "今日", "r": "きょう", "m": "today", "irr": true },
+      { "w": "明日", "r": "あした", "m": "tomorrow", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "[今日|きょう]は[日曜日|にちようび]です。", "en": "Today is Sunday." },
+      { "jp": "[毎日|まいにち][日本語|にほんご]をべんきょうします。", "en": "I study Japanese every day." }
+    ],
+    "lookalikes": ["目", "白", "田"],
+    "group": "nature"
+  },
+  {
+    "k": "月",
+    "keyword": "moon",
+    "meanings": ["moon", "month"],
+    "strokes": 4,
+    "on": ["ゲツ", "ガツ"],
+    "kun": ["つき"],
+    "origin": "A pictograph of a crescent moon, later straightened into this shape.",
+    "parts": [],
+    "story": "Compare with SUN (日): this one is taller and its left side curves like a crescent. A thin MOON tilted in the night sky.",
+    "readingHook": "GETSU — \"gets you\": the full moon gets you on Monday. GATSU for month names.",
+    "readingTip": "つき alone (the moon); ゲツ in 月曜日 and 今月; ガツ in month names (一月 = いちがつ).",
+    "vocab": [
+      { "w": "月曜日", "r": "げつようび", "m": "Monday" },
+      { "w": "月", "r": "つき", "m": "moon" },
+      { "w": "一月", "r": "いちがつ", "m": "January" },
+      { "w": "今月", "r": "こんげつ", "m": "this month" },
+      { "w": "毎月", "r": "まいつき", "m": "every month" }
+    ],
+    "sentences": [
+      { "jp": "[月曜日|げつようび]に[会|あ]いましょう。", "en": "Let's meet on Monday." },
+      { "jp": "[今月|こんげつ]は[四月|しがつ]です。", "en": "This month is April." }
+    ],
+    "lookalikes": ["日", "目"],
+    "group": "nature"
+  },
+  {
+    "k": "火",
+    "keyword": "fire",
+    "meanings": ["fire", "flame"],
+    "strokes": 4,
+    "on": ["カ"],
+    "kun": ["ひ"],
+    "origin": "A pictograph of flames rising, with sparks flying off on both sides.",
+    "parts": [{ "c": "人", "n": "person" }],
+    "story": "A person (人) with both arms flung up, sparks shooting off each side: they've stepped too close to the FIRE.",
+    "readingHook": "KA — \"ka-boom!\": fire explodes on Tuesday.",
+    "readingTip": "ひ alone (fire) and in 花火; カ in compounds like 火曜日 and 火山.",
+    "vocab": [
+      { "w": "火曜日", "r": "かようび", "m": "Tuesday" },
+      { "w": "火", "r": "ひ", "m": "fire" },
+      { "w": "花火", "r": "はなび", "m": "fireworks (ひ → び)" },
+      { "w": "火山", "r": "かざん", "m": "volcano" }
+    ],
+    "sentences": [
+      { "jp": "[火曜日|かようび]は[休|やす]みです。", "en": "Tuesday is my day off." },
+      { "jp": "なつに[花火|はなび]を[見|み]ました。", "en": "I watched fireworks in the summer." }
+    ],
+    "lookalikes": ["水", "大"],
+    "group": "nature"
+  },
+  {
+    "k": "水",
+    "keyword": "water",
+    "meanings": ["water"],
+    "strokes": 4,
+    "on": ["スイ"],
+    "kun": ["みず"],
+    "origin": "A pictograph of flowing water: a central stream with ripples splashing off both sides.",
+    "parts": [],
+    "story": "A tall waterfall line down the middle, with splashes leaping off left and right. Pour a glass of WATER and watch it splash.",
+    "readingHook": "MIZU — \"me, zoo!\": I give water to the zoo animals. SUI — \"sweet\" Wednesday water.",
+    "readingTip": "みず alone (お水 = water); スイ in compounds like 水曜日 and 水道.",
+    "vocab": [
+      { "w": "水", "r": "みず", "m": "water" },
+      { "w": "水曜日", "r": "すいようび", "m": "Wednesday" },
+      { "w": "水道", "r": "すいどう", "m": "tap water; water supply" },
+      { "w": "水着", "r": "みずぎ", "m": "swimsuit" }
+    ],
+    "sentences": [
+      { "jp": "お[水|みず]をください。", "en": "Water, please." },
+      { "jp": "[水曜日|すいようび]に[友|とも]だちと[会|あ]います。", "en": "I'm meeting a friend on Wednesday." }
+    ],
+    "lookalikes": ["木", "火"],
+    "group": "nature"
+  },
+  {
+    "k": "木",
+    "keyword": "tree",
+    "meanings": ["tree", "wood"],
+    "strokes": 4,
+    "on": ["モク", "ボク"],
+    "kun": ["き"],
+    "origin": "A pictograph of a tree: trunk, a crossbar of branches, and two roots spreading below.",
+    "parts": [{ "c": "十", "n": "ten (trunk and branches)" }],
+    "story": "A trunk crossed by branches (十), with two roots digging into the ground below. That's a TREE, drawn in four strokes.",
+    "readingHook": "KI — \"key\": the key is hidden under the tree. MOKU — \"mock\" Thursday.",
+    "readingTip": "き alone (tree); モク in 木曜日; ボク in a few compounds like 大木.",
+    "vocab": [
+      { "w": "木", "r": "き", "m": "tree; wood" },
+      { "w": "木曜日", "r": "もくようび", "m": "Thursday" },
+      { "w": "植木", "r": "うえき", "m": "garden plant; potted tree" },
+      { "w": "大木", "r": "たいぼく", "m": "big tree" }
+    ],
+    "sentences": [
+      { "jp": "[木|き]の[下|した]で[休|やす]みます。", "en": "I'll rest under the tree." },
+      { "jp": "[木曜日|もくようび]はひまですか。", "en": "Are you free on Thursday?" }
+    ],
+    "lookalikes": ["本", "休", "水"],
+    "group": "nature"
+  },
+  {
+    "k": "金",
+    "keyword": "gold",
+    "meanings": ["gold", "money", "metal"],
+    "strokes": 8,
+    "on": ["キン", "コン"],
+    "kun": ["かね", "かな"],
+    "origin": "Originally showed metal nuggets beside a casting mold; often read as a roof over earth (土) with nuggets buried inside.",
+    "parts": [{ "c": "人", "n": "roof" }, { "c": "王", "n": "king" }, { "c": "土", "n": "soil" }],
+    "story": "Under a pointed roof (人), two GOLD nuggets glint in the soil (土). Dig them up on Friday and you have money.",
+    "readingHook": "KIN — \"king\": a king's gold. KANE — \"cane\": a gold-topped cane bought with money.",
+    "readingTip": "お金 (おかね) is money; キン in 金曜日 and 金 (gold).",
+    "vocab": [
+      { "w": "金曜日", "r": "きんようび", "m": "Friday" },
+      { "w": "お金", "r": "おかね", "m": "money" },
+      { "w": "金", "r": "きん", "m": "gold" },
+      { "w": "お金持ち", "r": "おかねもち", "m": "rich person" }
+    ],
+    "sentences": [
+      { "jp": "お[金|かね]がありません。", "en": "I don't have any money." },
+      { "jp": "[金曜日|きんようび]はいそがしいです。", "en": "I'm busy on Friday." }
+    ],
+    "lookalikes": [],
+    "group": "nature"
+  },
+  {
+    "k": "土",
+    "keyword": "soil",
+    "meanings": ["soil", "earth", "ground"],
+    "strokes": 3,
+    "on": ["ド", "ト"],
+    "kun": ["つち"],
+    "origin": "A pictograph of a lump or mound of earth standing on the ground line.",
+    "parts": [{ "c": "十", "n": "ten" }, { "c": "一", "n": "one (ground)" }],
+    "story": "A sprout (十) pushing up from the ground line (一). Long bottom stroke = solid SOIL. Don't confuse it with 士, whose top is longer.",
+    "readingHook": "DO — \"dough\": Saturday, play with mud dough. TSUCHI — \"tsu-cheese\": dirt cheese.",
+    "readingTip": "つち alone (soil); ド in 土曜日; ト in 土地; 土産 (みやげ) is a special reading.",
+    "vocab": [
+      { "w": "土曜日", "r": "どようび", "m": "Saturday" },
+      { "w": "土", "r": "つち", "m": "soil; earth" },
+      { "w": "土地", "r": "とち", "m": "land; plot" },
+      { "w": "お土産", "r": "おみやげ", "m": "souvenir", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "[土曜日|どようび]に[山|やま]へ[行|い]きます。", "en": "I'm going to the mountains on Saturday." },
+      { "jp": "お[土産|みやげ]を[買|か]いました。", "en": "I bought a souvenir." }
+    ],
+    "lookalikes": ["上", "十"],
+    "group": "nature"
+  },
+  {
+    "k": "山",
+    "keyword": "mountain",
+    "meanings": ["mountain"],
+    "strokes": 3,
+    "on": ["サン"],
+    "kun": ["やま"],
+    "origin": "A pictograph of three mountain peaks, the middle one tallest.",
+    "parts": [],
+    "story": "Three peaks rising from one base, the tallest in the middle. It looks exactly like a MOUNTAIN range.",
+    "readingHook": "YAMA — \"yummy\": a mountain of yummy food. SAN in 富士山 — \"Fuji-san\".",
+    "readingTip": "やま alone; サン after mountain names (富士山 = ふじさん) and in 火山.",
+    "vocab": [
+      { "w": "山", "r": "やま", "m": "mountain" },
+      { "w": "富士山", "r": "ふじさん", "m": "Mt. Fuji" },
+      { "w": "火山", "r": "かざん", "m": "volcano" },
+      { "w": "山登り", "r": "やまのぼり", "m": "mountain climbing" }
+    ],
+    "sentences": [
+      { "jp": "[富士山|ふじさん]にのぼりたいです。", "en": "I want to climb Mt. Fuji." },
+      { "jp": "ここから[山|やま]が[見|み]えます。", "en": "You can see the mountains from here." }
+    ],
+    "lookalikes": ["出"],
+    "group": "nature"
+  },
+  {
+    "k": "川",
+    "keyword": "river",
+    "meanings": ["river", "stream"],
+    "strokes": 3,
+    "on": ["セン"],
+    "kun": ["かわ", "がわ"],
+    "origin": "A pictograph of water flowing between two banks.",
+    "parts": [],
+    "story": "Turn THREE (三) on its side and let it flow downhill. Three streams running down: a RIVER.",
+    "readingHook": "KAWA — \"kawaii\": a cute little river.",
+    "readingTip": "Almost always かわ; it becomes がわ after another word (小川 = おがわ, 品川 = しながわ).",
+    "vocab": [
+      { "w": "川", "r": "かわ", "m": "river" },
+      { "w": "小川", "r": "おがわ", "m": "stream; brook" },
+      { "w": "天の川", "r": "あまのがわ", "m": "the Milky Way" },
+      { "w": "品川", "r": "しながわ", "m": "Shinagawa (Tokyo)" }
+    ],
+    "sentences": [
+      { "jp": "この[川|かわ]はきれいですね。", "en": "This river is beautiful, isn't it?" },
+      { "jp": "[子|こ]どもが[川|かわ]でおよいでいます。", "en": "The kids are swimming in the river." }
+    ],
+    "lookalikes": ["三", "小"],
+    "group": "nature"
+  },
+  {
+    "k": "田",
+    "keyword": "rice field",
+    "meanings": ["rice field", "rice paddy"],
+    "strokes": 5,
+    "on": ["デン"],
+    "kun": ["た", "だ"],
+    "origin": "A pictograph of a field divided into four plots by raised paths.",
+    "parts": [{ "c": "口", "n": "mouth / box" }, { "c": "十", "n": "ten" }],
+    "story": "A square plot (口) cut by a cross of paths (十) into four neat squares. Seen from above: a RICE FIELD.",
+    "readingHook": "TA — \"ta-da!\": the rice field is ready. Common in names: 田中 (Tanaka).",
+    "readingTip": "た/だ in names and words (田中, 山田, 田んぼ); デン in compounds like 水田.",
+    "vocab": [
+      { "w": "田んぼ", "r": "たんぼ", "m": "rice paddy" },
+      { "w": "田中", "r": "たなか", "m": "Tanaka (surname)" },
+      { "w": "山田", "r": "やまだ", "m": "Yamada (surname)" },
+      { "w": "田舎", "r": "いなか", "m": "countryside", "irr": true },
+      { "w": "水田", "r": "すいでん", "m": "flooded rice field" }
+    ],
+    "sentences": [
+      { "jp": "[田中|たなか]さんはどこですか。", "en": "Where is Mr./Ms. Tanaka?" },
+      { "jp": "[田|た]んぼに[水|みず]があります。", "en": "There's water in the rice paddy." }
+    ],
+    "lookalikes": ["日", "目"],
+    "group": "nature"
+  },
+  {
+    "k": "天",
+    "keyword": "heaven",
+    "meanings": ["heaven", "sky", "nature"],
+    "strokes": 4,
+    "on": ["テン"],
+    "kun": ["あま", "あめ"],
+    "origin": "A big person (大) with an emphasized head; the space above the head came to mean the sky or heaven.",
+    "parts": [{ "c": "一", "n": "one" }, { "c": "大", "n": "big" }],
+    "story": "A big person (大) stretches up, and just ONE (一) line above their head is the edge of HEAVEN.",
+    "readingHook": "TEN — \"ten out of ten\": heavenly weather, ten points.",
+    "readingTip": "Usually テン (天気, 天国, 天ぷら); あま only in a few words like 天の川.",
+    "vocab": [
+      { "w": "天気", "r": "てんき", "m": "weather" },
+      { "w": "天ぷら", "r": "てんぷら", "m": "tempura" },
+      { "w": "天国", "r": "てんごく", "m": "heaven; paradise" },
+      { "w": "天の川", "r": "あまのがわ", "m": "the Milky Way" }
+    ],
+    "sentences": [
+      { "jp": "[明日|あした]の[天気|てんき]はどうですか。", "en": "How's the weather tomorrow?" },
+      { "jp": "[天|てん]ぷらを[食|た]べたいです。", "en": "I want to eat tempura." }
+    ],
+    "lookalikes": ["大"],
+    "group": "nature"
+  },
+  {
+    "k": "気",
+    "keyword": "spirit",
+    "meanings": ["spirit", "energy", "air", "mood"],
+    "strokes": 6,
+    "on": ["キ", "ケ"],
+    "kun": [],
+    "origin": "Simplified from 氣: vapor (气) rising from cooked rice (米), meaning breath or energy. Japanese simplified the 米 to メ.",
+    "parts": [{ "c": "气", "n": "steam / vapor" }, { "c": "メ", "n": "X (rice, simplified)" }],
+    "story": "Steam curls (气) up off a pot of rice (メ). That warm rising vapor is your SPIRIT: energy, mood, the air around you.",
+    "readingHook": "KI — \"key\": energy is the key. お元気ですか? \"Got your key-energy?\"",
+    "readingTip": "Almost always キ (天気, 元気, 電気); ケ only in rare words like 気配.",
+    "vocab": [
+      { "w": "元気", "r": "げんき", "m": "healthy; energetic" },
+      { "w": "天気", "r": "てんき", "m": "weather" },
+      { "w": "電気", "r": "でんき", "m": "electricity; lights" },
+      { "w": "人気", "r": "にんき", "m": "popular" },
+      { "w": "気持ち", "r": "きもち", "m": "feeling" }
+    ],
+    "sentences": [
+      { "jp": "お[元気|げんき]ですか。", "en": "How are you?" },
+      { "jp": "[電気|でんき]をつけてください。", "en": "Please turn on the lights." }
+    ],
+    "lookalikes": [],
+    "group": "nature"
+  },
+  {
+    "k": "雨",
+    "keyword": "rain",
+    "meanings": ["rain"],
+    "strokes": 8,
+    "on": ["ウ"],
+    "kun": ["あめ", "あま"],
+    "origin": "A pictograph of raindrops falling from clouds hanging under the line of the sky.",
+    "parts": [{ "c": "一", "n": "one (sky)" }, { "c": "冂", "n": "frame / window" }],
+    "story": "The sky line (一) on top, a window frame (冂) below, and four drops streaking down the glass. It's RAIN again.",
+    "readingHook": "AME — \"ah, meh\": \"Ah, meh, it's raining again.\"",
+    "readingTip": "あめ alone; あま in some compounds (雨水); ウ in formal words like 雨天. 小雨 becomes こさめ.",
+    "vocab": [
+      { "w": "雨", "r": "あめ", "m": "rain" },
+      { "w": "大雨", "r": "おおあめ", "m": "heavy rain" },
+      { "w": "小雨", "r": "こさめ", "m": "light rain (あめ → さめ)" },
+      { "w": "梅雨", "r": "つゆ", "m": "rainy season", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "[雨|あめ]がふっています。", "en": "It's raining." },
+      { "jp": "[明日|あした]は[雨|あめ]ですか。", "en": "Will it rain tomorrow?" }
+    ],
+    "lookalikes": ["電"],
+    "group": "nature"
+  },
+  {
+    "k": "空",
+    "keyword": "sky",
+    "meanings": ["sky", "empty", "air"],
+    "strokes": 8,
+    "on": ["クウ"],
+    "kun": ["そら", "あ.く", "から"],
+    "origin": "穴 (hole) plus 工 (work, mostly for sound): a hollow, empty space, which came to mean the empty sky.",
+    "parts": [{ "c": "穴", "n": "hole / cave" }, { "c": "工", "n": "work / craft" }],
+    "story": "A worker (工) digs through the roof of a cave (穴) and pokes out of the hole. Above him: nothing but empty SKY.",
+    "readingHook": "SORA — \"soar-a\": birds soar across the sky. KUU — \"cool\" air at the airport.",
+    "readingTip": "そら alone (the sky); クウ in compounds (空気, 空港); から in 空手.",
+    "vocab": [
+      { "w": "空", "r": "そら", "m": "sky" },
+      { "w": "空気", "r": "くうき", "m": "air" },
+      { "w": "空港", "r": "くうこう", "m": "airport" },
+      { "w": "空く", "r": "あく", "m": "to become empty / free" },
+      { "w": "空手", "r": "からて", "m": "karate (\"empty hand\")" }
+    ],
+    "sentences": [
+      { "jp": "[今日|きょう]は[空|そら]がきれいです。", "en": "The sky is beautiful today." },
+      { "jp": "[空港|くうこう]まで[電車|でんしゃ]で[行|い]きます。", "en": "I'll go to the airport by train." }
+    ],
+    "lookalikes": [],
+    "group": "nature"
+  },
+  {
+    "k": "花",
+    "keyword": "flower",
+    "meanings": ["flower", "blossom"],
+    "strokes": 7,
+    "on": ["カ"],
+    "kun": ["はな"],
+    "origin": "Grass radical (艹) plus 化 'change' (also giving the sound): a plant that changes into bloom.",
+    "parts": [{ "c": "艹", "n": "grass" }, { "c": "化", "n": "change" }],
+    "story": "Plain grass (艹) goes through a CHANGE (化) and bursts open: a FLOWER. Every bud is a plant changing its clothes.",
+    "readingHook": "HANA — \"Hannah\": Hannah loves flowers.",
+    "readingTip": "はな alone and in most words (花見, 花火); カ in compounds like 花びん.",
+    "vocab": [
+      { "w": "花", "r": "はな", "m": "flower" },
+      { "w": "花見", "r": "はなみ", "m": "cherry-blossom viewing" },
+      { "w": "花火", "r": "はなび", "m": "fireworks (\"flower fire\")" },
+      { "w": "花びん", "r": "かびん", "m": "vase" }
+    ],
+    "sentences": [
+      { "jp": "[花見|はなみ]に[行|い]きましょう。", "en": "Let's go cherry-blossom viewing." },
+      { "jp": "この[花|はな]は[何|なん]ですか。", "en": "What is this flower?" }
+    ],
+    "lookalikes": [],
+    "group": "nature"
+  }
+]

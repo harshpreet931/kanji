@@ -1,0 +1,693 @@
+[
+  {
+    "k": "人",
+    "keyword": "person",
+    "meanings": ["person", "people"],
+    "strokes": 2,
+    "on": ["ジン", "ニン"],
+    "kun": ["ひと"],
+    "origin": "A pictograph of a person seen from the side, standing or walking. Over time it was reduced to two leaning strokes.",
+    "parts": [],
+    "story": "Two legs striding forward with no arms, no head, just legs. That's the simplest PERSON you can draw, leaning in to walk.",
+    "readingHook": "JIN — a nationality: \"Ah, you're a gin-drinker, so you're British?\" 日本人 = Japanese person.",
+    "readingTip": "Alone it's ひと; after a country it's ジン (日本人), and when counting people it's ニン (三人), except 一人 ひとり and 二人 ふたり.",
+    "vocab": [
+      { "w": "人", "r": "ひと", "m": "person" },
+      { "w": "日本人", "r": "にほんじん", "m": "Japanese person" },
+      { "w": "三人", "r": "さんにん", "m": "three people" },
+      { "w": "一人", "r": "ひとり", "m": "one person; alone", "irr": true },
+      { "w": "大人", "r": "おとな", "m": "adult", "irr": true }
+    ],
+    "sentences": [
+      { "jp": "わたしは[日本人|にほんじん]です。", "en": "I am Japanese." },
+      { "jp": "かぞくは[四人|よにん]です。", "en": "There are four people in my family." }
+    ],
+    "lookalikes": ["入", "八", "大"],
+    "group": "people"
+  },
+  {
+    "k": "口",
+    "keyword": "mouth",
+    "meanings": ["mouth", "opening", "entrance"],
+    "strokes": 3,
+    "on": ["コウ"],
+    "kun": ["くち", "ぐち"],
+    "origin": "A pictograph of an open mouth, squared off by the brush. It is extended to mean any opening, like a doorway or exit.",
+    "parts": [],
+    "story": "Open wide and say \"ahh\": a square, gaping MOUTH. Every box-shaped hole in a kanji is usually this mouth.",
+    "readingHook": "KUCHI — \"Coochie-coochie-coo!\" you say, poking a baby until its mouth opens.",
+    "readingTip": "Alone it's くち, and it becomes ぐち in exit/entrance words (出口, 東口); ON コウ appears in words like 人口.",
+    "vocab": [
+      { "w": "口", "r": "くち", "m": "mouth" },
+      { "w": "出口", "r": "でぐち", "m": "exit" },
+      { "w": "入り口", "r": "いりぐち", "m": "entrance" },
+      { "w": "人口", "r": "じんこう", "m": "population" }
+    ],
+    "sentences": [
+      { "jp": "[出口|でぐち]はどこですか。", "en": "Where is the exit?" },
+      { "jp": "[口|くち]を[大|おお]きくあけてください。", "en": "Please open your mouth wide." }
+    ],
+    "lookalikes": ["日", "中", "右"],
+    "group": "people"
+  },
+  {
+    "k": "目",
+    "keyword": "eye",
+    "meanings": ["eye", "ordinal suffix (-th)", "look"],
+    "strokes": 5,
+    "on": ["モク"],
+    "kun": ["め"],
+    "origin": "A pictograph of an eye, originally drawn horizontally with the pupil in the middle, then turned upright to fit the column.",
+    "parts": [],
+    "story": "Turn your head sideways: the box is an EYE and the two inner lines are the eyelid and pupil, staring back at you.",
+    "readingHook": "ME — \"Look at ME!\" says the eye.",
+    "readingTip": "Almost always め (目, 二つ目); モク shows up in bookish compounds like 目次 and 目的.",
+    "vocab": [
+      { "w": "目", "r": "め", "m": "eye" },
+      { "w": "二つ目", "r": "ふたつめ", "m": "the second one" },
+      { "w": "目薬", "r": "めぐすり", "m": "eye drops" },
+      { "w": "目次", "r": "もくじ", "m": "table of contents" }
+    ],
+    "sentences": [
+      { "jp": "[目|め]がいたいです。", "en": "My eyes hurt." },
+      { "jp": "[二|ふた]つ[目|め]のかどを[右|みぎ]にまがってください。", "en": "Please turn right at the second corner." }
+    ],
+    "lookalikes": ["日", "白", "耳"],
+    "group": "people"
+  },
+  {
+    "k": "耳",
+    "keyword": "ear",
+    "meanings": ["ear"],
+    "strokes": 6,
+    "on": ["ジ"],
+    "kun": ["みみ"],
+    "origin": "A pictograph of an ear, showing the outer rim and inner folds. The bottom stroke sweeping right is the earlobe.",
+    "parts": [],
+    "story": "Like 目 but with a lobe dangling off the bottom and the frame poking up: a big floppy EAR, rungs inside like the ear's folds.",
+    "readingHook": "MIMI — \"Me? Me?\" you ask, cupping your ear because you didn't hear.",
+    "readingTip": "Almost always みみ; ジ appears only in medical words like 耳鼻科.",
+    "vocab": [
+      { "w": "耳", "r": "みみ", "m": "ear" },
+      { "w": "空耳", "r": "そらみみ", "m": "mishearing; hearing things" },
+      { "w": "初耳", "r": "はつみみ", "m": "news to me, first time hearing" },
+      { "w": "耳鼻科", "r": "じびか", "m": "ear-nose-throat doctor" }
+    ],
+    "sentences": [
+      { "jp": "[耳|みみ]がいたいです。", "en": "My ear hurts." },
+      { "jp": "[耳|みみ]が[大|おお]きいですね。", "en": "You have big ears!" }
+    ],
+    "lookalikes": ["目"],
+    "group": "people"
+  },
+  {
+    "k": "手",
+    "keyword": "hand",
+    "meanings": ["hand", "person skilled at"],
+    "strokes": 4,
+    "on": ["シュ"],
+    "kun": ["て"],
+    "origin": "A pictograph of a hand with spread fingers; the horizontal strokes are fingers and the hooked vertical is the palm and wrist.",
+    "parts": [],
+    "story": "Three fingers stacked across a wrist that hooks at the bottom. Wave your HAND and you'll see it.",
+    "readingHook": "TE — \"Take my hand,\" said with a te-te-tender smile.",
+    "readingTip": "Alone it's て (手, 手紙); シュ appears for 'person who does' (歌手, 選手); 上手・下手 are special readings.",
+    "vocab": [
+      { "w": "手", "r": "て", "m": "hand" },
+      { "w": "上手", "r": "じょうず", "m": "skillful, good at", "irr": true },
+      { "w": "下手", "r": "へた", "m": "unskillful, bad at", "irr": true },
+      { "w": "手紙", "r": "てがみ", "m": "letter" },
+      { "w": "切手", "r": "きって", "m": "postage stamp" }
+    ],
+    "sentences": [
+      { "jp": "[日本語|にほんご]が[上手|じょうず]ですね。", "en": "Your Japanese is good!" },
+      { "jp": "[手|て]をあらってください。", "en": "Please wash your hands." }
+    ],
+    "lookalikes": ["千", "午"],
+    "group": "people"
+  },
+  {
+    "k": "足",
+    "keyword": "foot",
+    "meanings": ["foot", "leg", "be enough", "add"],
+    "strokes": 7,
+    "on": ["ソク"],
+    "kun": ["あし", "た.りる", "た.す"],
+    "origin": "The top 口 represents the kneecap (or leg joint) and the bottom is a foot (a form of 止). Together: the whole leg down to the foot.",
+    "parts": [
+      { "c": "口", "n": "kneecap" },
+      { "c": "止", "n": "foot / stop" }
+    ],
+    "story": "A round kneecap on top, a foot planted underneath, toe pointing right. Kick! That's your FOOT.",
+    "readingHook": "ASHI — \"Ah, she stepped on my foot!\"",
+    "readingTip": "Body part is あし; as a verb it's た.りる (enough) / た.す (add); ソク counts pairs of shoes (一足 いっそく).",
+    "vocab": [
+      { "w": "足", "r": "あし", "m": "foot, leg" },
+      { "w": "足りる", "r": "たりる", "m": "to be enough" },
+      { "w": "足す", "r": "たす", "m": "to add" },
+      { "w": "一足", "r": "いっそく", "m": "one pair (of shoes/socks)" },
+      { "w": "遠足", "r": "えんそく", "m": "school trip, excursion" }
+    ],
+    "sentences": [
+      { "jp": "[足|あし]がいたいです。", "en": "My feet hurt." },
+      { "jp": "お[金|かね]が[足|た]りません。", "en": "I don't have enough money." }
+    ],
+    "lookalikes": [],
+    "group": "people"
+  },
+  {
+    "k": "力",
+    "keyword": "power",
+    "meanings": ["power", "strength", "force"],
+    "strokes": 2,
+    "on": ["リョク", "リキ"],
+    "kun": ["ちから"],
+    "origin": "Usually explained as a pictograph of a plow (or a flexed arm with muscle). Working the plow takes strength.",
+    "parts": [],
+    "story": "A flexed arm: the hooked stroke is the bent elbow, the slash the bulging bicep. Pure muscle POWER.",
+    "readingHook": "CHIKARA — \"Cheek-a-rah!\" the strongman yells, puffing his cheeks as he lifts.",
+    "readingTip": "Alone it's ちから; in compounds it's リョク (体力, 協力), and リキ in a few words like 力士 (sumo wrestler).",
+    "vocab": [
+      { "w": "力", "r": "ちから", "m": "power, strength" },
+      { "w": "体力", "r": "たいりょく", "m": "physical strength, stamina" },
+      { "w": "協力", "r": "きょうりょく", "m": "cooperation" },
+      { "w": "力士", "r": "りきし", "m": "sumo wrestler" }
+    ],
+    "sentences": [
+      { "jp": "[父|ちち]は[力|ちから]がつよいです。", "en": "My father is strong." },
+      { "jp": "ちょっと[力|ちから]をかしてください。", "en": "Please lend me a hand." }
+    ],
+    "lookalikes": ["刀", "九", "万"],
+    "group": "people"
+  },
+  {
+    "k": "男",
+    "keyword": "man",
+    "meanings": ["man", "male"],
+    "strokes": 7,
+    "on": ["ダン", "ナン"],
+    "kun": ["おとこ"],
+    "origin": "Rice field 田 over strength/plow 力: the one who puts his strength into the field. A genuine compound of meaning.",
+    "parts": [
+      { "c": "田", "n": "rice field" },
+      { "c": "力", "n": "power" }
+    ],
+    "story": "Field 田 on top, POWER 力 below: the MAN who hauls the plow through the rice field all day.",
+    "readingHook": "OTOKO — \"Oh, toe-ko!\" the man stubbed his toe in the field.",
+    "readingTip": "Alone and in 男の人/男の子 it's おとこ; ダン in 男性 and 男女; ナン in birth-order words like 長男.",
+    "vocab": [
+      { "w": "男", "r": "おとこ", "m": "man, male" },
+      { "w": "男の人", "r": "おとこのひと", "m": "man" },
+      { "w": "男の子", "r": "おとこのこ", "m": "boy" },
+      { "w": "男性", "r": "だんせい", "m": "male (polite)" },
+      { "w": "長男", "r": "ちょうなん", "m": "eldest son" }
+    ],
+    "sentences": [
+      { "jp": "あの[男|おとこ]の[人|ひと]はだれですか。", "en": "Who is that man?" },
+      { "jp": "[男|おとこ]の[子|こ]が[二人|ふたり]います。", "en": "I have two boys." }
+    ],
+    "lookalikes": ["田", "町"],
+    "group": "people"
+  },
+  {
+    "k": "女",
+    "keyword": "woman",
+    "meanings": ["woman", "female"],
+    "strokes": 3,
+    "on": ["ジョ", "ニョ"],
+    "kun": ["おんな", "め"],
+    "origin": "A pictograph of a woman kneeling with her arms crossed in front of her.",
+    "parts": [],
+    "story": "Crossed legs and a long sweeping stroke: a WOMAN sitting gracefully, knees folded.",
+    "readingHook": "ONNA — \"On a\" date, the woman orders first.",
+    "readingTip": "Alone and in 女の人/女の子 it's おんな; ジョ in 女性 and 彼女.",
+    "vocab": [
+      { "w": "女", "r": "おんな", "m": "woman, female" },
+      { "w": "女の人", "r": "おんなのひと", "m": "woman" },
+      { "w": "女の子", "r": "おんなのこ", "m": "girl" },
+      { "w": "女性", "r": "じょせい", "m": "female (polite)" },
+      { "w": "彼女", "r": "かのじょ", "m": "she; girlfriend" }
+    ],
+    "sentences": [
+      { "jp": "[女|おんな]の[子|こ]が[一人|ひとり]います。", "en": "I have one girl." },
+      { "jp": "あの[女|おんな]の[人|ひと]は[先生|せんせい]です。", "en": "That woman is a teacher." }
+    ],
+    "lookalikes": ["母", "安"],
+    "group": "people"
+  },
+  {
+    "k": "子",
+    "keyword": "child",
+    "meanings": ["child", "small thing (suffix)"],
+    "strokes": 3,
+    "on": ["シ", "ス"],
+    "kun": ["こ"],
+    "origin": "A pictograph of a baby with a big head and arms outstretched, its legs wrapped together in swaddling.",
+    "parts": [],
+    "story": "A baby wrapped in a blanket, arms flung wide for a hug. Big head, no legs: a tiny CHILD.",
+    "readingHook": "KO — \"Coo!\" goes the little child.",
+    "readingTip": "Alone it's こ (子ども, 女の子); as a noun suffix it's シ/ス (帽子, 様子, お菓子).",
+    "vocab": [
+      { "w": "子ども", "r": "こども", "m": "child" },
+      { "w": "女の子", "r": "おんなのこ", "m": "girl" },
+      { "w": "帽子", "r": "ぼうし", "m": "hat" },
+      { "w": "お菓子", "r": "おかし", "m": "sweets, snacks" },
+      { "w": "調子", "r": "ちょうし", "m": "condition, shape" }
+    ],
+    "sentences": [
+      { "jp": "[子|こ]どもが[三人|さんにん]います。", "en": "I have three children." },
+      { "jp": "[男|おとこ]の[子|こ]は[元気|げんき]です。", "en": "The boy is full of energy." }
+    ],
+    "lookalikes": ["学", "字"],
+    "group": "people"
+  },
+  {
+    "k": "父",
+    "keyword": "father",
+    "meanings": ["father"],
+    "strokes": 4,
+    "on": ["フ"],
+    "kun": ["ちち"],
+    "origin": "Originally a hand holding a stick or stone axe, a symbol of the head of the household's authority and work.",
+    "parts": [
+      { "c": "八", "n": "eight" },
+      { "c": "乂", "n": "crossed sticks" }
+    ],
+    "story": "Dad's two eyebrows 八 raised over a crossed X: FATHER says \"X marks the spot, no dessert!\"",
+    "readingHook": "CHICHI — Your own dad: \"Cheech!\" Someone else's: お父さん (otōsan).",
+    "readingTip": "Say ちち (父) for your own father, お父さん for someone else's or when addressing him; フ appears in 祖父 and 父母.",
+    "vocab": [
+      { "w": "父", "r": "ちち", "m": "(my) father" },
+      { "w": "お父さん", "r": "おとうさん", "m": "father (polite / addressing)", "irr": true },
+      { "w": "祖父", "r": "そふ", "m": "(my) grandfather" },
+      { "w": "父母", "r": "ふぼ", "m": "father and mother, parents" }
+    ],
+    "sentences": [
+      { "jp": "[父|ちち]は[先生|せんせい]です。", "en": "My father is a teacher." },
+      { "jp": "お[父|とう]さんはお[元気|げんき]ですか。", "en": "How is your father?" }
+    ],
+    "lookalikes": ["文", "交"],
+    "group": "people"
+  },
+  {
+    "k": "母",
+    "keyword": "mother",
+    "meanings": ["mother"],
+    "strokes": 5,
+    "on": ["ボ"],
+    "kun": ["はは"],
+    "origin": "Derived from 女 (woman) with two dots added for breasts: a woman who nurses, a mother.",
+    "parts": [
+      { "c": "女", "n": "woman (origin)" }
+    ],
+    "story": "A woman 女 squared into a frame, with two dots for nursing breasts: MOTHER feeding the baby.",
+    "readingHook": "HAHA — Mom laughs \"Ha-ha!\" at your jokes. Someone else's: お母さん (okāsan).",
+    "readingTip": "Say はは (母) for your own mother, お母さん for someone else's or when addressing her; ボ appears in 祖母 and 父母.",
+    "vocab": [
+      { "w": "母", "r": "はは", "m": "(my) mother" },
+      { "w": "お母さん", "r": "おかあさん", "m": "mother (polite / addressing)", "irr": true },
+      { "w": "祖母", "r": "そぼ", "m": "(my) grandmother" },
+      { "w": "母国", "r": "ぼこく", "m": "home country" }
+    ],
+    "sentences": [
+      { "jp": "[母|はは]はりょうりが[上手|じょうず]です。", "en": "My mother is a good cook." },
+      { "jp": "お[母|かあ]さん、ただいま！", "en": "Mom, I'm home!" }
+    ],
+    "lookalikes": ["毎", "女"],
+    "group": "people"
+  },
+  {
+    "k": "友",
+    "keyword": "friend",
+    "meanings": ["friend"],
+    "strokes": 4,
+    "on": ["ユウ"],
+    "kun": ["とも"],
+    "origin": "Two right hands (ナ and 又) placed together: people who give each other a hand.",
+    "parts": [
+      { "c": "ナ", "n": "hand" },
+      { "c": "又", "n": "right hand" }
+    ],
+    "story": "One hand ナ on top, another hand 又 below, clasped together. A FRIEND is someone who lends a hand.",
+    "readingHook": "TOMO — \"Tomorrow\" I'll see my friend again.",
+    "readingTip": "Kun とも in 友だち (the everyday word); ON ユウ in more formal 友人 and 親友.",
+    "vocab": [
+      { "w": "友だち", "r": "ともだち", "m": "friend" },
+      { "w": "友人", "r": "ゆうじん", "m": "friend (formal)" },
+      { "w": "親友", "r": "しんゆう", "m": "best friend" },
+      { "w": "友情", "r": "ゆうじょう", "m": "friendship" }
+    ],
+    "sentences": [
+      { "jp": "[友|とも]だちとえいがを[見|み]ます。", "en": "I'll watch a movie with a friend." },
+      { "jp": "かれはわたしの[友|とも]だちです。", "en": "He is my friend." }
+    ],
+    "lookalikes": ["左", "右"],
+    "group": "people"
+  },
+  {
+    "k": "上",
+    "keyword": "above",
+    "meanings": ["above", "up", "top", "go up"],
+    "strokes": 3,
+    "on": ["ジョウ"],
+    "kun": ["うえ", "あ.がる", "あ.げる"],
+    "origin": "An indicative character: a mark placed above a base line, meaning 'up' or 'above'.",
+    "parts": [
+      { "c": "卜", "n": "pointer" },
+      { "c": "一", "n": "ground line" }
+    ],
+    "story": "A flagpole stands on the ground line, its little flag fluttering toward the sky: everything points ABOVE.",
+    "readingHook": "UE — \"Way up!\" — \"Whee, up we go!\" Ue-ee!",
+    "readingTip": "Position is うえ, rising verbs are あ.がる/あ.げる; ジョウ in compounds (屋上, 上手).",
+    "vocab": [
+      { "w": "上", "r": "うえ", "m": "above, on top" },
+      { "w": "上がる", "r": "あがる", "m": "to go up, rise" },
+      { "w": "上手", "r": "じょうず", "m": "skillful", "irr": true },
+      { "w": "屋上", "r": "おくじょう", "m": "rooftop" },
+      { "w": "上着", "r": "うわぎ", "m": "jacket" }
+    ],
+    "sentences": [
+      { "jp": "[本|ほん]はつくえの[上|うえ]にあります。", "en": "The book is on the desk." },
+      { "jp": "どうぞ、お[上|あ]がりください。", "en": "Please, come on in." }
+    ],
+    "lookalikes": ["下", "土", "止"],
+    "group": "position"
+  },
+  {
+    "k": "下",
+    "keyword": "below",
+    "meanings": ["below", "down", "under", "lower"],
+    "strokes": 3,
+    "on": ["カ", "ゲ"],
+    "kun": ["した", "さ.がる", "くだ.さる"],
+    "origin": "An indicative character: a mark hanging below a top line, meaning 'down' or 'below'.",
+    "parts": [
+      { "c": "一", "n": "ceiling line" },
+      { "c": "卜", "n": "pointer" }
+    ],
+    "story": "A line for the ceiling, a plumb line dangling down from it: everything points BELOW.",
+    "readingHook": "SHITA — \"Sh*t, a spider under the bed!\" Look below.",
+    "readingTip": "Position is した; verbs are さ.がる/お.りる; くだ.さい in requests (from くだ.さる); カ/ゲ in compounds like 地下鉄, 下車.",
+    "vocab": [
+      { "w": "下", "r": "した", "m": "below, under" },
+      { "w": "下さい", "r": "ください", "m": "please give me" },
+      { "w": "下手", "r": "へた", "m": "unskillful, bad at", "irr": true },
+      { "w": "地下鉄", "r": "ちかてつ", "m": "subway" },
+      { "w": "くつ下", "r": "くつした", "m": "socks" }
+    ],
+    "sentences": [
+      { "jp": "ねこはいすの[下|した]にいます。", "en": "The cat is under the chair." },
+      { "jp": "わたしはうたが[下手|へた]です。", "en": "I'm bad at singing." }
+    ],
+    "lookalikes": ["上", "卜"],
+    "group": "position"
+  },
+  {
+    "k": "中",
+    "keyword": "middle",
+    "meanings": ["middle", "inside", "during", "throughout"],
+    "strokes": 4,
+    "on": ["チュウ", "ジュウ"],
+    "kun": ["なか"],
+    "origin": "A line passing through the center of a box, often explained as a flagpole planted in the middle of a camp or a target pierced through.",
+    "parts": [
+      { "c": "口", "n": "box" },
+      { "c": "丨", "n": "line" }
+    ],
+    "story": "An arrow shot straight through the dead MIDDLE of a target box. Bullseye!",
+    "readingHook": "NAKA — \"Knock a\" hole right in the middle.",
+    "readingTip": "Alone it's なか (inside); チュウ in compounds (中国, 中学校); after a time word it's ジュウ meaning 'all through' (一日中).",
+    "vocab": [
+      { "w": "中", "r": "なか", "m": "inside, middle" },
+      { "w": "中国", "r": "ちゅうごく", "m": "China" },
+      { "w": "一日中", "r": "いちにちじゅう", "m": "all day long" },
+      { "w": "中学生", "r": "ちゅうがくせい", "m": "junior high student" },
+      { "w": "真ん中", "r": "まんなか", "m": "right in the middle" }
+    ],
+    "sentences": [
+      { "jp": "かばんの[中|なか]に[何|なに]がありますか。", "en": "What's in the bag?" },
+      { "jp": "[一日中|いちにちじゅう][雨|あめ]でした。", "en": "It rained all day." }
+    ],
+    "lookalikes": ["口"],
+    "group": "position"
+  },
+  {
+    "k": "左",
+    "keyword": "left",
+    "meanings": ["left"],
+    "strokes": 5,
+    "on": ["サ"],
+    "kun": ["ひだり"],
+    "origin": "A hand (ナ) holding a carpenter's square (工): the left hand that holds the tool steady while the right hand works.",
+    "parts": [
+      { "c": "ナ", "n": "hand" },
+      { "c": "工", "n": "tool / craft" }
+    ],
+    "story": "The hand ナ holds a tool 工 while you work: the LEFT hand steadies, the right hammers. Stroke tip: 左 starts with the horizontal line, then the slanting stroke.",
+    "readingHook": "HIDARI — \"He darey (dares) to turn left!\"",
+    "readingTip": "Almost always ひだり; サ appears in 左右 (left and right).",
+    "vocab": [
+      { "w": "左", "r": "ひだり", "m": "left" },
+      { "w": "左手", "r": "ひだりて", "m": "left hand" },
+      { "w": "左側", "r": "ひだりがわ", "m": "left side" },
+      { "w": "左右", "r": "さゆう", "m": "left and right" }
+    ],
+    "sentences": [
+      { "jp": "つぎのかどを[左|ひだり]にまがってください。", "en": "Please turn left at the next corner." },
+      { "jp": "トイレは[左|ひだり]です。", "en": "The restroom is on the left." }
+    ],
+    "lookalikes": ["右", "友"],
+    "group": "position"
+  },
+  {
+    "k": "右",
+    "keyword": "right",
+    "meanings": ["right"],
+    "strokes": 5,
+    "on": ["ウ", "ユウ"],
+    "kun": ["みぎ"],
+    "origin": "A hand (ナ) with a mouth (口): the hand that brings food to the mouth, i.e. the right hand.",
+    "parts": [
+      { "c": "ナ", "n": "hand" },
+      { "c": "口", "n": "mouth" }
+    ],
+    "story": "The hand ナ feeding the mouth 口 is your RIGHT hand. Stroke tip: 右 starts with the slanting stroke, then the horizontal line, the opposite of 左.",
+    "readingHook": "MIGI — \"Me, gee, I'm always right!\"",
+    "readingTip": "Almost always みぎ; ウ appears in 左右 (さゆう) and 右折 (right turn).",
+    "vocab": [
+      { "w": "右", "r": "みぎ", "m": "right" },
+      { "w": "右手", "r": "みぎて", "m": "right hand" },
+      { "w": "右側", "r": "みぎがわ", "m": "right side" },
+      { "w": "左右", "r": "さゆう", "m": "left and right" }
+    ],
+    "sentences": [
+      { "jp": "[駅|えき]は[右|みぎ]にあります。", "en": "The station is on the right." },
+      { "jp": "[右手|みぎて]でかいてください。", "en": "Please write with your right hand." }
+    ],
+    "lookalikes": ["左", "石", "友"],
+    "group": "position"
+  },
+  {
+    "k": "外",
+    "keyword": "outside",
+    "meanings": ["outside", "foreign", "other"],
+    "strokes": 5,
+    "on": ["ガイ", "ゲ"],
+    "kun": ["そと", "ほか", "はず.す"],
+    "origin": "Evening 夕 + a divination crack 卜. Divination was normally done in the morning, so doing it in the evening was outside the norm.",
+    "parts": [
+      { "c": "夕", "n": "evening" },
+      { "c": "卜", "n": "divining rod" }
+    ],
+    "story": "In the evening 夕 a fortune-teller 卜 is kicked OUTSIDE to read the stars, because nobody wants weird predictions indoors.",
+    "readingHook": "GAI — \"Guy\" from outside: 外国人 (gaikokujin), a foreign guy.",
+    "readingTip": "Alone it's そと (outside); ガイ in compounds like 外国 and 海外.",
+    "vocab": [
+      { "w": "外", "r": "そと", "m": "outside" },
+      { "w": "外国", "r": "がいこく", "m": "foreign country" },
+      { "w": "外国人", "r": "がいこくじん", "m": "foreigner" },
+      { "w": "海外", "r": "かいがい", "m": "overseas" }
+    ],
+    "sentences": [
+      { "jp": "[外|そと]はさむいです。", "en": "It's cold outside." },
+      { "jp": "[外国|がいこく]へ[行|い]きたいです。", "en": "I want to go abroad." }
+    ],
+    "lookalikes": ["名", "夕"],
+    "group": "position"
+  },
+  {
+    "k": "前",
+    "keyword": "front",
+    "meanings": ["front", "before", "ago"],
+    "strokes": 9,
+    "on": ["ゼン"],
+    "kun": ["まえ"],
+    "origin": "Originally a foot on a boat moving forward (the top and 月 'boat'); the knife 刂 was added later as a phonetic/meaning element. The core idea is 'going forward'.",
+    "parts": [
+      { "c": "䒑", "n": "horns / feet" },
+      { "c": "月", "n": "moon (originally boat)" },
+      { "c": "刂", "n": "knife" }
+    ],
+    "story": "A boat 月 with a knife 刂 lashed on, cutting through the waves, horns pointing ahead: always in FRONT.",
+    "readingHook": "MAE — \"My\" place is in front of the line! Ma-e!",
+    "readingTip": "Alone it's まえ (前, 三年前, 名前); ゼン in compounds like 午前.",
+    "vocab": [
+      { "w": "前", "r": "まえ", "m": "front; before" },
+      { "w": "名前", "r": "なまえ", "m": "name" },
+      { "w": "午前", "r": "ごぜん", "m": "a.m., morning" },
+      { "w": "駅前", "r": "えきまえ", "m": "in front of the station" },
+      { "w": "三年前", "r": "さんねんまえ", "m": "three years ago" }
+    ],
+    "sentences": [
+      { "jp": "[駅|えき]の[前|まえ]で[会|あ]いましょう。", "en": "Let's meet in front of the station." },
+      { "jp": "[午前|ごぜん][九時|くじ]に[来|き]てください。", "en": "Please come at 9 a.m." }
+    ],
+    "lookalikes": [],
+    "group": "position"
+  },
+  {
+    "k": "後",
+    "keyword": "behind",
+    "meanings": ["behind", "after", "later", "back"],
+    "strokes": 9,
+    "on": ["ゴ", "コウ"],
+    "kun": ["うし.ろ", "あと", "のち"],
+    "origin": "Going 彳 + small thread 幺 + dragging feet 夂: someone tied by a little thread, trailing along and falling behind.",
+    "parts": [
+      { "c": "彳", "n": "going" },
+      { "c": "幺", "n": "thread" },
+      { "c": "夂", "n": "dragging feet" }
+    ],
+    "story": "On the road 彳, a kid with a string 幺 tied to his ankle drags his feet 夂, always lagging BEHIND.",
+    "readingHook": "USHIRO — \"Oo, she rows\" from the back of the boat. Behind!",
+    "readingTip": "Physical 'behind' is うし.ろ, 'after/later' is あと (後で); ゴ in 午後 and 最後.",
+    "vocab": [
+      { "w": "後ろ", "r": "うしろ", "m": "behind, back" },
+      { "w": "後で", "r": "あとで", "m": "later" },
+      { "w": "午後", "r": "ごご", "m": "p.m., afternoon" },
+      { "w": "最後", "r": "さいご", "m": "last, the end" }
+    ],
+    "sentences": [
+      { "jp": "[後|あと]で[電話|でんわ]します。", "en": "I'll call you later." },
+      { "jp": "[午後|ごご]はひまですか。", "en": "Are you free in the afternoon?" }
+    ],
+    "lookalikes": ["行"],
+    "group": "position"
+  },
+  {
+    "k": "東",
+    "keyword": "east",
+    "meanings": ["east"],
+    "strokes": 8,
+    "on": ["トウ"],
+    "kun": ["ひがし"],
+    "origin": "Originally a picture of a sack tied at both ends, borrowed for its sound to mean 'east'. The popular reading 'sun 日 rising behind a tree 木' is folk etymology but a handy visual.",
+    "parts": [
+      { "c": "木", "n": "tree" },
+      { "c": "日", "n": "sun" }
+    ],
+    "story": "The sun 日 peeks through the branches of a tree 木 at dawn. The sun rises in the EAST.",
+    "readingHook": "TŌ — \"Toe\"-kyo: 東京 is the eastern capital.",
+    "readingTip": "Alone and with 口 it's ひがし (東口); トウ in compounds like 東京 and 関東.",
+    "vocab": [
+      { "w": "東", "r": "ひがし", "m": "east" },
+      { "w": "東京", "r": "とうきょう", "m": "Tokyo" },
+      { "w": "東口", "r": "ひがしぐち", "m": "east exit" },
+      { "w": "関東", "r": "かんとう", "m": "Kantō region" }
+    ],
+    "sentences": [
+      { "jp": "[東京|とうきょう]にすんでいます。", "en": "I live in Tokyo." },
+      { "jp": "[東口|ひがしぐち]でまっています。", "en": "I'll be waiting at the east exit." }
+    ],
+    "lookalikes": ["車", "来"],
+    "group": "position"
+  },
+  {
+    "k": "西",
+    "keyword": "west",
+    "meanings": ["west"],
+    "strokes": 6,
+    "on": ["セイ", "サイ"],
+    "kun": ["にし"],
+    "origin": "Originally a picture of a bird's nest or basket; borrowed for 'west', often linked to birds returning to the nest at sunset.",
+    "parts": [
+      { "c": "一", "n": "lid" },
+      { "c": "儿", "n": "legs" },
+      { "c": "口", "n": "box" }
+    ],
+    "story": "A lidded basket-nest where the birds return when the sun sets in the WEST.",
+    "readingHook": "NISHI — \"Knee she\" bends to watch the sunset in the west.",
+    "readingTip": "Alone and with 口 it's にし (西口); サイ in 関西, セイ in 西洋.",
+    "vocab": [
+      { "w": "西", "r": "にし", "m": "west" },
+      { "w": "西口", "r": "にしぐち", "m": "west exit" },
+      { "w": "関西", "r": "かんさい", "m": "Kansai region" },
+      { "w": "西洋", "r": "せいよう", "m": "the West, Western countries" }
+    ],
+    "sentences": [
+      { "jp": "[西口|にしぐち]はどこですか。", "en": "Where is the west exit?" },
+      { "jp": "[日|ひ]は[西|にし]にしずみます。", "en": "The sun sets in the west." }
+    ],
+    "lookalikes": ["四"],
+    "group": "position"
+  },
+  {
+    "k": "南",
+    "keyword": "south",
+    "meanings": ["south"],
+    "strokes": 9,
+    "on": ["ナン"],
+    "kun": ["みなみ"],
+    "origin": "Originally a picture of a hanging bell or drum-like instrument, borrowed for its sound to mean 'south'.",
+    "parts": [
+      { "c": "十", "n": "ten / cross" },
+      { "c": "冂", "n": "frame" },
+      { "c": "䒑", "n": "horns" },
+      { "c": "干", "n": "dry / pole" }
+    ],
+    "story": "A cross 十 on top of a frame with a pole inside: a compass case with the needle swinging SOUTH.",
+    "readingHook": "MINAMI — \"Mean Amy\" moved down south.",
+    "readingTip": "Alone and with 口 it's みなみ (南口); ナン in compounds like 南米 and 東南アジア.",
+    "vocab": [
+      { "w": "南", "r": "みなみ", "m": "south" },
+      { "w": "南口", "r": "みなみぐち", "m": "south exit" },
+      { "w": "南米", "r": "なんべい", "m": "South America" },
+      { "w": "東南アジア", "r": "とうなんアジア", "m": "Southeast Asia" }
+    ],
+    "sentences": [
+      { "jp": "[南口|みなみぐち]で[会|あ]いましょう。", "en": "Let's meet at the south exit." },
+      { "jp": "[南|みなみ]のしまに[行|い]きたいです。", "en": "I want to go to a southern island." }
+    ],
+    "lookalikes": ["半"],
+    "group": "position"
+  },
+  {
+    "k": "北",
+    "keyword": "north",
+    "meanings": ["north"],
+    "strokes": 5,
+    "on": ["ホク"],
+    "kun": ["きた"],
+    "origin": "Two people sitting back to back; it first meant 'back' (now 背). Since a ruler sat facing south, his back faced north.",
+    "parts": [
+      { "c": "丬", "n": "person facing left" },
+      { "c": "匕", "n": "person facing right" }
+    ],
+    "story": "Two people sit back to back, turning away from each other, shivering in the cold NORTH wind.",
+    "readingHook": "KITA — \"Kit-a\" for the cold: pack a warm kit for the north.",
+    "readingTip": "Alone and with 口 it's きた (北口); ホク/ホッ in compounds like 東北 and 北海道.",
+    "vocab": [
+      { "w": "北", "r": "きた", "m": "north" },
+      { "w": "北口", "r": "きたぐち", "m": "north exit" },
+      { "w": "東北", "r": "とうほく", "m": "Tōhoku region; northeast" },
+      { "w": "北海道", "r": "ほっかいどう", "m": "Hokkaido" },
+      { "w": "南北", "r": "なんぼく", "m": "north and south" }
+    ],
+    "sentences": [
+      { "jp": "[北海道|ほっかいどう]はさむいです。", "en": "Hokkaido is cold." },
+      { "jp": "[北口|きたぐち]を[出|で]てください。", "en": "Please go out the north exit." }
+    ],
+    "lookalikes": ["比", "化"],
+    "group": "position"
+  }
+]

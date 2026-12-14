@@ -1,0 +1,629 @@
+[
+  {
+    "k": "見",
+    "keyword": "see",
+    "meanings": ["see", "look", "watch", "show"],
+    "strokes": 7,
+    "on": ["ケン"],
+    "kun": ["み.る", "み.せる", "み.える"],
+    "origin": "A big eye (目) set on a pair of legs (儿): a person drawn as nothing but a walking eye, the act of looking.",
+    "parts": [{ "c": "目", "n": "eye" }, { "c": "儿", "n": "legs" }],
+    "story": "A giant EYE sprouted legs and goes strolling around town. It has no mouth or hands. All it can do is SEE.",
+    "readingHook": "MI — \"Me! Look at ME!\" shouts the walking eyeball.",
+    "readingTip": "As a verb it's み (見る / 見ます / 見せる); in compounds like 意見 and 見学 it's ケン.",
+    "vocab": [
+      { "w": "見る", "r": "みる", "m": "to see, to watch" },
+      { "w": "見せる", "r": "みせる", "m": "to show" },
+      { "w": "花見", "r": "はなみ", "m": "cherry-blossom viewing" },
+      { "w": "意見", "r": "いけん", "m": "opinion" }
+    ],
+    "sentences": [
+      { "jp": "[毎日|まいにち]テレビを[見|み]ます。", "en": "I watch TV every day." },
+      { "jp": "しゃしんを[見|み]せてください。", "en": "Please show me the photo." }
+    ],
+    "lookalikes": ["目", "貝"],
+    "group": "actions"
+  },
+  {
+    "k": "聞",
+    "keyword": "hear",
+    "meanings": ["hear", "listen", "ask"],
+    "strokes": 14,
+    "on": ["ブン", "モン"],
+    "kun": ["き.く", "き.こえる"],
+    "origin": "An ear (耳) inside a gate (門). The gate also gives the old sound モン, and the picture fits: an ear pressed to the door.",
+    "parts": [{ "c": "門", "n": "gate" }, { "c": "耳", "n": "ear" }],
+    "story": "A nosy neighbor squeezes his EAR between the two doors of a GATE to HEAR every word of the gossip inside.",
+    "readingHook": "KI — an ear at the KEYhole: \"key-ku\", I can hear you!",
+    "readingTip": "As a verb it's き (聞く = listen, or ask; 聞こえる = be audible); ブン appears in 新聞.",
+    "vocab": [
+      { "w": "聞く", "r": "きく", "m": "to listen; to ask" },
+      { "w": "新聞", "r": "しんぶん", "m": "newspaper" },
+      { "w": "聞こえる", "r": "きこえる", "m": "to be heard, audible" },
+      { "w": "聞き手", "r": "ききて", "m": "listener" }
+    ],
+    "sentences": [
+      { "jp": "[毎日|まいにち]おんがくを[聞|き]きます。", "en": "I listen to music every day." },
+      { "jp": "[先生|せんせい]に[聞|き]いてください。", "en": "Please ask the teacher." }
+    ],
+    "lookalikes": ["間"],
+    "group": "actions"
+  },
+  {
+    "k": "読",
+    "keyword": "read",
+    "meanings": ["read"],
+    "strokes": 14,
+    "on": ["ドク", "トク"],
+    "kun": ["よ.む"],
+    "origin": "Words (言) plus 売 (originally 賣), which gives the sound. Reading was originally reading aloud, calling out the words like a peddler calls out his wares.",
+    "parts": [{ "c": "言", "n": "say / words" }, { "c": "売", "n": "sell" }],
+    "story": "A market seller SAYS his words out loud so he can SELL them. Every customer stops to READ along.",
+    "readingHook": "YO — \"YO, read this!\" Hand someone a book with the greeting.",
+    "readingTip": "As a verb it's よ (読む / 読みます); in compounds like 読書 it's ドク.",
+    "vocab": [
+      { "w": "読む", "r": "よむ", "m": "to read" },
+      { "w": "読書", "r": "どくしょ", "m": "reading (books)" },
+      { "w": "読み方", "r": "よみかた", "m": "way of reading, pronunciation" },
+      { "w": "読者", "r": "どくしゃ", "m": "reader" }
+    ],
+    "sentences": [
+      { "jp": "[本|ほん]を[読|よ]みます。", "en": "I read books." },
+      { "jp": "[父|ちち]は[毎日|まいにち][新聞|しんぶん]を[読|よ]みます。", "en": "My father reads the newspaper every day." }
+    ],
+    "lookalikes": ["話", "語"],
+    "group": "actions"
+  },
+  {
+    "k": "書",
+    "keyword": "write",
+    "meanings": ["write", "book", "document"],
+    "strokes": 10,
+    "on": ["ショ"],
+    "kun": ["か.く"],
+    "origin": "A hand holding a brush upright (聿) over a container that later became 日. It shows a brush putting words down.",
+    "parts": [{ "c": "聿", "n": "brush in hand" }, { "c": "日", "n": "sun / page" }],
+    "story": "A hand grips a tall brush, its lines stacked like bristles, and holds it over a sunny page to WRITE.",
+    "readingHook": "KA — scribble your name on a CAR: \"ka-ku\", I write!",
+    "readingTip": "As a verb it's か (書く / 書きます); ショ appears in compounds like 辞書 and 図書館.",
+    "vocab": [
+      { "w": "書く", "r": "かく", "m": "to write" },
+      { "w": "辞書", "r": "じしょ", "m": "dictionary" },
+      { "w": "図書館", "r": "としょかん", "m": "library" },
+      { "w": "書き方", "r": "かきかた", "m": "way of writing" }
+    ],
+    "sentences": [
+      { "jp": "ここに[名前|なまえ]を[書|か]いてください。", "en": "Please write your name here." },
+      { "jp": "[友|とも]だちにてがみを[書|か]きます。", "en": "I'm writing a letter to my friend." }
+    ],
+    "lookalikes": [],
+    "group": "actions"
+  },
+  {
+    "k": "話",
+    "keyword": "talk",
+    "meanings": ["talk", "speak", "story", "conversation"],
+    "strokes": 13,
+    "on": ["ワ"],
+    "kun": ["はな.す", "はなし"],
+    "origin": "Words (言) plus a right side that is now written as 舌 (tongue). It was originally a sound element, but tongue and words make a fair picture of talk.",
+    "parts": [{ "c": "言", "n": "say / words" }, { "c": "舌", "n": "tongue" }],
+    "story": "Words pour out on the left while a wagging TONGUE does the work on the right. That's how you TALK.",
+    "readingHook": "HANASU — HANNAH SUes everyone because she can't stop talking.",
+    "readingTip": "As a verb it's はな (話す / 話します), the noun is はなし; ワ appears in 電話 and 会話.",
+    "vocab": [
+      { "w": "話す", "r": "はなす", "m": "to speak, to talk" },
+      { "w": "話", "r": "はなし", "m": "talk, story" },
+      { "w": "電話", "r": "でんわ", "m": "telephone" },
+      { "w": "会話", "r": "かいわ", "m": "conversation" }
+    ],
+    "sentences": [
+      { "jp": "[先生|せんせい]と[話|はな]しました。", "en": "I talked with the teacher." },
+      { "jp": "こんばん、[母|はは]に[電話|でんわ]します。", "en": "I'll call my mother tonight." }
+    ],
+    "lookalikes": ["語", "読"],
+    "group": "actions"
+  },
+  {
+    "k": "言",
+    "keyword": "say",
+    "meanings": ["say", "word", "speech"],
+    "strokes": 7,
+    "on": ["ゲン", "ゴン"],
+    "kun": ["い.う", "こと"],
+    "origin": "A mouth (口) with lines of speech rising above it. It is the standard radical for anything to do with words.",
+    "parts": [{ "c": "口", "n": "mouth" }],
+    "story": "A MOUTH at the bottom and four lines of sound floating up from it, like a speech bubble. That's what you SAY.",
+    "readingHook": "II — \"EEE!\" is what you say when you see a spider.",
+    "readingTip": "As a verb it's い (言う / 言います, and 言う is pronounced ゆう); こと in 言葉; ゲン in compounds like 方言.",
+    "vocab": [
+      { "w": "言う", "r": "いう", "m": "to say" },
+      { "w": "言葉", "r": "ことば", "m": "word, language" },
+      { "w": "一言", "r": "ひとこと", "m": "a single word, a few words" },
+      { "w": "方言", "r": "ほうげん", "m": "dialect" }
+    ],
+    "sentences": [
+      { "jp": "[日本語|にほんご]で「water」は[何|なん]と[言|い]いますか。", "en": "How do you say \"water\" in Japanese?" },
+      { "jp": "「ありがとう」と[言|い]いました。", "en": "I said \"thank you\"." }
+    ],
+    "lookalikes": ["話"],
+    "group": "actions"
+  },
+  {
+    "k": "食",
+    "keyword": "eat",
+    "meanings": ["eat", "food", "meal"],
+    "strokes": 9,
+    "on": ["ショク", "ジキ"],
+    "kun": ["た.べる", "く.う"],
+    "origin": "A lid (the roof on top) over a vessel heaped with food. It's a covered dish, ready to eat.",
+    "parts": [{ "c": "人", "n": "lid / roof" }, { "c": "良", "n": "good" }],
+    "story": "Lift the roof-shaped lid and something GOOD is steaming underneath. Time to EAT.",
+    "readingHook": "TA — \"TA-DA! Dinner's served, let's eat!\"",
+    "readingTip": "As a verb it's た (食べる / 食べます / 食べ物); ショク appears in compounds like 食堂 and 食事.",
+    "vocab": [
+      { "w": "食べる", "r": "たべる", "m": "to eat" },
+      { "w": "食べ物", "r": "たべもの", "m": "food" },
+      { "w": "食堂", "r": "しょくどう", "m": "cafeteria, dining hall" },
+      { "w": "食事", "r": "しょくじ", "m": "meal" }
+    ],
+    "sentences": [
+      { "jp": "いっしょに[食|た]べましょう。", "en": "Let's eat together." },
+      { "jp": "[友|とも]だちとレストランで[食|た]べます。", "en": "I'm eating at a restaurant with a friend." }
+    ],
+    "lookalikes": ["飲"],
+    "group": "actions"
+  },
+  {
+    "k": "飲",
+    "keyword": "drink",
+    "meanings": ["drink", "swallow"],
+    "strokes": 12,
+    "on": ["イン"],
+    "kun": ["の.む"],
+    "origin": "The food radical (食) plus 欠, a person with a wide-open mouth. Together they show something going down the throat.",
+    "parts": [{ "c": "食", "n": "eat / food" }, { "c": "欠", "n": "open mouth, yawn" }],
+    "story": "Next to the FOOD a person opens their mouth wide, but there's nothing to chew. They gulp it down instead: DRINK.",
+    "readingHook": "NO — \"NO more drinks for me!\" (then you nomu another one).",
+    "readingTip": "As a verb it's の (飲む / 飲みます / 飲み物); イン appears only in formal compounds like 飲食.",
+    "vocab": [
+      { "w": "飲む", "r": "のむ", "m": "to drink" },
+      { "w": "飲み物", "r": "のみもの", "m": "a drink, beverage" },
+      { "w": "飲み会", "r": "のみかい", "m": "drinking party" },
+      { "w": "飲食", "r": "いんしょく", "m": "eating and drinking" }
+    ],
+    "sentences": [
+      { "jp": "まいあさ[水|みず]を[飲|の]みます。", "en": "I drink water every morning." },
+      { "jp": "コーヒーを[飲|の]みませんか。", "en": "Would you like to have some coffee?" }
+    ],
+    "lookalikes": ["食"],
+    "group": "actions"
+  },
+  {
+    "k": "行",
+    "keyword": "go",
+    "meanings": ["go", "carry out", "line, row"],
+    "strokes": 6,
+    "on": ["コウ", "ギョウ"],
+    "kun": ["い.く", "おこな.う"],
+    "origin": "A pictograph of a crossroads, two streets crossing, seen from above and split into left and right halves.",
+    "parts": [{ "c": "彳", "n": "step" }, { "c": "亍", "n": "step (right half)" }],
+    "story": "A crossroads split down the middle: left street, right street. Pick one and GO!",
+    "readingHook": "IKU — \"EE-KOO! Let's go!\" yells the kid at the crossroads.",
+    "readingTip": "As a verb it's い (行く / 行きます, but the te-form is 行って); コウ appears in 銀行 and 旅行.",
+    "vocab": [
+      { "w": "行く", "r": "いく", "m": "to go" },
+      { "w": "銀行", "r": "ぎんこう", "m": "bank" },
+      { "w": "旅行", "r": "りょこう", "m": "trip, travel" },
+      { "w": "一行", "r": "いちぎょう", "m": "one line (of text)" }
+    ],
+    "sentences": [
+      { "jp": "[毎日|まいにち][学校|がっこう]に[行|い]きます。", "en": "I go to school every day." },
+      { "jp": "[来週|らいしゅう]、[友|とも]だちと[山|やま]へ[行|い]きます。", "en": "Next week I'm going to the mountains with a friend." }
+    ],
+    "lookalikes": [],
+    "group": "actions"
+  },
+  {
+    "k": "来",
+    "keyword": "come",
+    "meanings": ["come", "next (week, year)"],
+    "strokes": 7,
+    "on": ["ライ"],
+    "kun": ["く.る", "き.ます", "こ.ない"],
+    "origin": "Originally a pictograph of a wheat plant with drooping ears. The word for wheat sounded like the word for 'come', so the character was borrowed for it.",
+    "parts": [{ "c": "一", "n": "one" }, { "c": "米", "n": "rice / grain" }],
+    "story": "A grain stalk (米) with one extra bar on top grows ripe. Harvest time has COME!",
+    "readingHook": "KURU — \"Come on, CREW!\" Then politely: \"KI-masu.\"",
+    "readingTip": "Irregular verb: dictionary くる, polite きます (来て = きて), negative こない; ライ means 'next' in 来週, 来月, 来年.",
+    "vocab": [
+      { "w": "来る", "r": "くる", "m": "to come" },
+      { "w": "来週", "r": "らいしゅう", "m": "next week" },
+      { "w": "来月", "r": "らいげつ", "m": "next month" },
+      { "w": "来年", "r": "らいねん", "m": "next year" }
+    ],
+    "sentences": [
+      { "jp": "[友|とも]だちがうちに[来|き]ます。", "en": "My friend is coming to my house." },
+      { "jp": "[来年|らいねん]、また[来|き]てください。", "en": "Please come again next year." }
+    ],
+    "lookalikes": ["木", "米"],
+    "group": "actions"
+  },
+  {
+    "k": "出",
+    "keyword": "exit",
+    "meanings": ["exit", "go out", "leave", "take out"],
+    "strokes": 5,
+    "on": ["シュツ", "スイ"],
+    "kun": ["で.る", "だ.す"],
+    "origin": "Originally a foot stepping up and out of a pit or enclosure. Today it looks like two stacked mountains.",
+    "parts": [{ "c": "山", "n": "mountain" }],
+    "story": "One MOUNTAIN stacked on another. You climb up and over both to reach the EXIT.",
+    "readingHook": "DE — \"DAY out!\" Get out of the house and go.",
+    "readingTip": "でる is to go out (家を出ます) and だす is to take something out (出します); シュツ/シュッ in 出発, and 出口 uses で.",
+    "vocab": [
+      { "w": "出る", "r": "でる", "m": "to go out, to leave" },
+      { "w": "出す", "r": "だす", "m": "to take out, to send" },
+      { "w": "出口", "r": "でぐち", "m": "exit" },
+      { "w": "出発", "r": "しゅっぱつ", "m": "departure" }
+    ],
+    "sentences": [
+      { "jp": "[七時|しちじ]にうちを[出|で]ます。", "en": "I leave home at seven." },
+      { "jp": "[出口|でぐち]はどこですか。", "en": "Where is the exit?" }
+    ],
+    "lookalikes": ["山"],
+    "group": "actions"
+  },
+  {
+    "k": "入",
+    "keyword": "enter",
+    "meanings": ["enter", "put in"],
+    "strokes": 2,
+    "on": ["ニュウ"],
+    "kun": ["はい.る", "い.れる", "い.る"],
+    "origin": "An early pictograph often read as an arrowhead or a wedge pushing into an opening. Its exact origin is debated.",
+    "parts": [],
+    "story": "It's 人 (person) with the long stroke flipped to the other side, a person ducking low to ENTER a doorway.",
+    "readingHook": "HAIRU — \"HI! RU in!\" Greet people as they come in.",
+    "readingTip": "はいる is to go in (入ります) and いれる is to put something in; 入口 is いりぐち and 入学 is ニュウ.",
+    "vocab": [
+      { "w": "入る", "r": "はいる", "m": "to enter" },
+      { "w": "入れる", "r": "いれる", "m": "to put in" },
+      { "w": "入口", "r": "いりぐち", "m": "entrance" },
+      { "w": "入学", "r": "にゅうがく", "m": "entering school" }
+    ],
+    "sentences": [
+      { "jp": "まいばんおふろに[入|はい]ります。", "en": "I take a bath every night." },
+      { "jp": "コーヒーにさとうを[入|い]れますか。", "en": "Do you put sugar in your coffee?" }
+    ],
+    "lookalikes": ["人", "八"],
+    "group": "actions"
+  },
+  {
+    "k": "休",
+    "keyword": "rest",
+    "meanings": ["rest", "day off", "holiday"],
+    "strokes": 6,
+    "on": ["キュウ"],
+    "kun": ["やす.む", "やす.み"],
+    "origin": "A person (亻) leaning against a tree (木), taking a break in its shade.",
+    "parts": [{ "c": "亻", "n": "person" }, { "c": "木", "n": "tree" }],
+    "story": "A tired PERSON slumps against a TREE in the shade to REST. Do not disturb.",
+    "readingHook": "YASUMI — \"YAh, SUE ME, I'm taking a day off.\"",
+    "readingTip": "As a verb it's やす (休む / 休みます, noun 休み); キュウ appears in compounds like 休日.",
+    "vocab": [
+      { "w": "休む", "r": "やすむ", "m": "to rest; to take a day off" },
+      { "w": "休み", "r": "やすみ", "m": "rest, holiday, day off" },
+      { "w": "夏休み", "r": "なつやすみ", "m": "summer vacation" },
+      { "w": "休日", "r": "きゅうじつ", "m": "holiday, day off" }
+    ],
+    "sentences": [
+      { "jp": "[今日|きょう]は[休|やす]みです。", "en": "Today is my day off." },
+      { "jp": "ちょっと[休|やす]みましょう。", "en": "Let's take a short rest." }
+    ],
+    "lookalikes": ["体", "木"],
+    "group": "actions"
+  },
+  {
+    "k": "買",
+    "keyword": "buy",
+    "meanings": ["buy"],
+    "strokes": 12,
+    "on": ["バイ"],
+    "kun": ["か.う"],
+    "origin": "A net (罒) over a cowrie shell (貝). Shells were early money, so scooping up shells in a net means buying.",
+    "parts": [{ "c": "罒", "n": "net" }, { "c": "貝", "n": "shell (money)" }],
+    "story": "You cast a NET full of SHELL money over the market stall. Everything in it is yours: BUY!",
+    "readingHook": "KAU — \"I'll buy that COW!\"",
+    "readingTip": "As a verb it's か (買う / 買います / 買い物); バイ appears in compounds like 売買.",
+    "vocab": [
+      { "w": "買う", "r": "かう", "m": "to buy" },
+      { "w": "買い物", "r": "かいもの", "m": "shopping" },
+      { "w": "売買", "r": "ばいばい", "m": "buying and selling" },
+      { "w": "買い手", "r": "かいて", "m": "buyer" }
+    ],
+    "sentences": [
+      { "jp": "[店|みせ]で[本|ほん]を[買|か]いました。", "en": "I bought a book at the shop." },
+      { "jp": "[新|あたら]しいくつを[買|か]いたいです。", "en": "I want to buy new shoes." }
+    ],
+    "lookalikes": ["見", "貝"],
+    "group": "actions"
+  },
+  {
+    "k": "立",
+    "keyword": "stand",
+    "meanings": ["stand", "rise", "set up"],
+    "strokes": 5,
+    "on": ["リツ"],
+    "kun": ["た.つ", "た.てる"],
+    "origin": "A pictograph of a person standing with arms out and feet planted on the ground line.",
+    "parts": [{ "c": "亠", "n": "head / lid" }, { "c": "一", "n": "ground" }],
+    "story": "A head on top, arms spread, legs apart, feet firmly on the ground line. Someone has learned to STAND.",
+    "readingHook": "TATSU — \"TA-TSU!\" a soldier snaps to attention and stands.",
+    "readingTip": "As a verb it's た (立つ / 立ちます, te-form 立って); リツ appears in compounds like 国立.",
+    "vocab": [
+      { "w": "立つ", "r": "たつ", "m": "to stand" },
+      { "w": "立てる", "r": "たてる", "m": "to stand (something) up, to set up" },
+      { "w": "国立", "r": "こくりつ", "m": "national (state-run)" },
+      { "w": "目立つ", "r": "めだつ", "m": "to stand out" }
+    ],
+    "sentences": [
+      { "jp": "[立|た]ってください。", "en": "Please stand up." },
+      { "jp": "[駅|えき]の[前|まえ]に[立|た]っています。", "en": "I'm standing in front of the station." }
+    ],
+    "lookalikes": ["音"],
+    "group": "actions"
+  },
+  {
+    "k": "国",
+    "keyword": "country",
+    "meanings": ["country", "nation"],
+    "strokes": 8,
+    "on": ["コク"],
+    "kun": ["くに"],
+    "origin": "The modern form is a jewel (玉) inside borders (囗). It replaced the older 國 (borders around a guarded territory) in the 1940s reform.",
+    "parts": [{ "c": "囗", "n": "enclosure, borders" }, { "c": "玉", "n": "jewel" }],
+    "story": "Draw the borders and put the king's JEWEL safely inside. Now you have a COUNTRY.",
+    "readingHook": "KUNI — \"COO, NEAT country!\"",
+    "readingTip": "Alone it's くに; in compounds it's コク/ゴク, as in 中国, 国語 and 国立.",
+    "vocab": [
+      { "w": "国", "r": "くに", "m": "country" },
+      { "w": "中国", "r": "ちゅうごく", "m": "China" },
+      { "w": "韓国", "r": "かんこく", "m": "South Korea" },
+      { "w": "国語", "r": "こくご", "m": "national language (Japanese, as a school subject)" }
+    ],
+    "sentences": [
+      { "jp": "お[国|くに]はどちらですか。", "en": "Which country are you from?" },
+      { "jp": "[中国|ちゅうごく]から[来|き]ました。", "en": "I came from China." }
+    ],
+    "lookalikes": [],
+    "group": "places"
+  },
+  {
+    "k": "語",
+    "keyword": "language",
+    "meanings": ["language", "word", "tell"],
+    "strokes": 14,
+    "on": ["ゴ"],
+    "kun": ["かた.る"],
+    "origin": "Words (言) plus 吾 ('I', made of 五 + 口), which gives the sound ゴ. It meant words you speak yourself.",
+    "parts": [{ "c": "言", "n": "say / words" }, { "c": "五", "n": "five" }, { "c": "口", "n": "mouth" }],
+    "story": "Words coming out of FIVE MOUTHS at once, all in different tongues. Welcome to the LANGUAGE school.",
+    "readingHook": "GO — \"GO speak another language!\" Add ご to a country name.",
+    "readingTip": "Almost always ゴ: add it to a country to name the language (日本語, 中国語); かたる is rare.",
+    "vocab": [
+      { "w": "日本語", "r": "にほんご", "m": "Japanese (language)" },
+      { "w": "英語", "r": "えいご", "m": "English (language)" },
+      { "w": "中国語", "r": "ちゅうごくご", "m": "Chinese (language)" },
+      { "w": "単語", "r": "たんご", "m": "word, vocabulary" },
+      { "w": "物語", "r": "ものがたり", "m": "tale, story" }
+    ],
+    "sentences": [
+      { "jp": "[日本語|にほんご]を[少|すこ]し[話|はな]します。", "en": "I speak a little Japanese." },
+      { "jp": "[何語|なにご]を[話|はな]しますか。", "en": "What language do you speak?" }
+    ],
+    "lookalikes": ["話", "読"],
+    "group": "places"
+  },
+  {
+    "k": "電",
+    "keyword": "electricity",
+    "meanings": ["electricity", "lightning"],
+    "strokes": 13,
+    "on": ["デン"],
+    "kun": [],
+    "origin": "Rain (雨) over a zig-zag lightning bolt (originally 申). It meant lightning from a storm and came to mean electricity.",
+    "parts": [{ "c": "雨", "n": "rain" }, { "c": "电", "n": "lightning bolt" }],
+    "story": "Out of the RAIN clouds a bolt zaps down and curls its tail. Raw ELECTRICITY.",
+    "readingHook": "DEN — a cozy DEN full of humming electric gadgets.",
+    "readingTip": "Always デン: 電車, 電話, 電気.",
+    "vocab": [
+      { "w": "電車", "r": "でんしゃ", "m": "train (electric)" },
+      { "w": "電話", "r": "でんわ", "m": "telephone" },
+      { "w": "電気", "r": "でんき", "m": "electricity; light" },
+      { "w": "電池", "r": "でんち", "m": "battery" }
+    ],
+    "sentences": [
+      { "jp": "[電気|でんき]をけしてください。", "en": "Please turn off the light." },
+      { "jp": "[電話|でんわ]ばんごうは[何|なん]ですか。", "en": "What's your phone number?" }
+    ],
+    "lookalikes": ["雨"],
+    "group": "places"
+  },
+  {
+    "k": "車",
+    "keyword": "car",
+    "meanings": ["car", "vehicle", "wheel"],
+    "strokes": 7,
+    "on": ["シャ"],
+    "kun": ["くるま"],
+    "origin": "A pictograph of a cart seen from above: the box in the middle and the axle running through, with the wheels flattened to bars.",
+    "parts": [],
+    "story": "Look down on a cart from above: a box body, an axle through the middle, a wheel bar top and bottom. Modern version: CAR.",
+    "readingHook": "KURUMA — \"CREW, MA! Get in the car!\"",
+    "readingTip": "Alone it's くるま; in compounds it's シャ, as in 電車 and 自転車.",
+    "vocab": [
+      { "w": "車", "r": "くるま", "m": "car" },
+      { "w": "電車", "r": "でんしゃ", "m": "train" },
+      { "w": "自転車", "r": "じてんしゃ", "m": "bicycle" },
+      { "w": "車内", "r": "しゃない", "m": "inside the car/train" }
+    ],
+    "sentences": [
+      { "jp": "[父|ちち]は[車|くるま]で[会社|かいしゃ]に[行|い]きます。", "en": "My father goes to work by car." },
+      { "jp": "[電車|でんしゃ]は[何時|なんじ]に[来|き]ますか。", "en": "What time does the train come?" }
+    ],
+    "lookalikes": ["東"],
+    "group": "places"
+  },
+  {
+    "k": "道",
+    "keyword": "road",
+    "meanings": ["road", "way", "path"],
+    "strokes": 12,
+    "on": ["ドウ", "トウ"],
+    "kun": ["みち"],
+    "origin": "A head (首) plus the movement radical (辶). It means heading along a route, and by extension 'the way' as a method or discipline.",
+    "parts": [{ "c": "首", "n": "head / neck" }, { "c": "辶", "n": "movement" }],
+    "story": "A HEAD rides the moving walkway (辶) out of town. It's following the ROAD.",
+    "readingHook": "MICHI — \"ME, CHEE!\" Mickey runs down the road.",
+    "readingTip": "Alone it's みち; ドウ appears in compounds like 書道, 水道 and 北海道.",
+    "vocab": [
+      { "w": "道", "r": "みち", "m": "road, way" },
+      { "w": "水道", "r": "すいどう", "m": "water supply, tap water" },
+      { "w": "書道", "r": "しょどう", "m": "calligraphy" },
+      { "w": "北海道", "r": "ほっかいどう", "m": "Hokkaido" }
+    ],
+    "sentences": [
+      { "jp": "この[道|みち]をまっすぐ[行|い]ってください。", "en": "Please go straight along this road." },
+      { "jp": "[駅|えき]までの[道|みち]をおしえてください。", "en": "Please tell me the way to the station." }
+    ],
+    "lookalikes": [],
+    "group": "places"
+  },
+  {
+    "k": "店",
+    "keyword": "shop",
+    "meanings": ["shop", "store"],
+    "strokes": 8,
+    "on": ["テン"],
+    "kun": ["みせ"],
+    "origin": "A building with an open front (广) plus 占, which gives the sound and suggests 'set in place'. It's a building where goods are laid out.",
+    "parts": [{ "c": "广", "n": "building, shelter" }, { "c": "占", "n": "fortune-telling" }],
+    "story": "Under an open roof a fortune-teller (占) sets up a stall. Business grows and it becomes a SHOP.",
+    "readingHook": "MISE — \"ME SEE a shop!\" Point at the window display.",
+    "readingTip": "Alone it's みせ; テン appears in compounds like 店員 and 書店.",
+    "vocab": [
+      { "w": "店", "r": "みせ", "m": "shop, store" },
+      { "w": "店員", "r": "てんいん", "m": "shop clerk" },
+      { "w": "書店", "r": "しょてん", "m": "bookstore" },
+      { "w": "喫茶店", "r": "きっさてん", "m": "coffee shop, café" }
+    ],
+    "sentences": [
+      { "jp": "この[店|みせ]は[安|やす]いです。", "en": "This shop is cheap." },
+      { "jp": "[店|みせ]は[何時|なんじ]までですか。", "en": "Until what time is the shop open?" }
+    ],
+    "lookalikes": ["広"],
+    "group": "places"
+  },
+  {
+    "k": "駅",
+    "keyword": "station",
+    "meanings": ["station"],
+    "strokes": 14,
+    "on": ["エキ"],
+    "kun": [],
+    "origin": "A horse (馬) plus a sound element, simplified from 驛 to 尺. It was a post station where couriers swapped tired horses.",
+    "parts": [{ "c": "馬", "n": "horse" }, { "c": "尺", "n": "measure" }],
+    "story": "Couriers galloped in on HORSES, measured out the distance and changed mounts. Today trains stop at the same STATION.",
+    "readingHook": "EKI — \"EEK! I missed my train at the station!\"",
+    "readingTip": "Always エキ: 駅, 駅前, 東京駅.",
+    "vocab": [
+      { "w": "駅", "r": "えき", "m": "station" },
+      { "w": "駅前", "r": "えきまえ", "m": "in front of the station" },
+      { "w": "駅員", "r": "えきいん", "m": "station staff" },
+      { "w": "東京駅", "r": "とうきょうえき", "m": "Tokyo Station" }
+    ],
+    "sentences": [
+      { "jp": "[駅|えき]はどこですか。", "en": "Where is the station?" },
+      { "jp": "[駅前|えきまえ]で[会|あ]いましょう。", "en": "Let's meet in front of the station." }
+    ],
+    "lookalikes": [],
+    "group": "places"
+  },
+  {
+    "k": "社",
+    "keyword": "company",
+    "meanings": ["company", "shrine", "society"],
+    "strokes": 7,
+    "on": ["シャ", "ジャ"],
+    "kun": ["やしろ"],
+    "origin": "An altar (礻, from 示) plus earth (土). It was a shrine to the local earth god, and the community that gathered there gave the sense of 'society' and 'company'.",
+    "parts": [{ "c": "礻", "n": "altar" }, { "c": "土", "n": "earth" }],
+    "story": "Everyone in the village gathers at the ALTAR on the EARTH mound. That crowd becomes the first COMPANY.",
+    "readingHook": "SHA — the SHAH runs a huge company.",
+    "readingTip": "Almost always シャ/ジャ: 会社, 社長, 神社.",
+    "vocab": [
+      { "w": "会社", "r": "かいしゃ", "m": "company" },
+      { "w": "会社員", "r": "かいしゃいん", "m": "company employee" },
+      { "w": "社長", "r": "しゃちょう", "m": "company president" },
+      { "w": "神社", "r": "じんじゃ", "m": "Shinto shrine" }
+    ],
+    "sentences": [
+      { "jp": "[会社|かいしゃ]は[駅|えき]の[前|まえ]です。", "en": "My company is in front of the station." },
+      { "jp": "[今日|きょう]は[会社|かいしゃ]を[休|やす]みます。", "en": "I'm taking today off work." }
+    ],
+    "lookalikes": [],
+    "group": "places"
+  },
+  {
+    "k": "会",
+    "keyword": "meet",
+    "meanings": ["meet", "meeting", "association"],
+    "strokes": 6,
+    "on": ["カイ", "エ"],
+    "kun": ["あ.う"],
+    "origin": "The old form 會 shows a lid fitted onto a pot: things coming together. It now means meeting and gathering.",
+    "parts": [{ "c": "人", "n": "roof / lid" }, { "c": "二", "n": "two" }, { "c": "ム", "n": "nose / private" }],
+    "story": "Under one roof (人), TWO people stand nose to nose. They finally MEET.",
+    "readingHook": "AU — \"OW!\" We bumped heads when we met.",
+    "readingTip": "As a verb it's あ (人に会う / 会います); カイ appears in compounds like 会社 and 会話.",
+    "vocab": [
+      { "w": "会う", "r": "あう", "m": "to meet" },
+      { "w": "会社", "r": "かいしゃ", "m": "company" },
+      { "w": "会話", "r": "かいわ", "m": "conversation" },
+      { "w": "会議", "r": "かいぎ", "m": "meeting, conference" }
+    ],
+    "sentences": [
+      { "jp": "[日曜日|にちようび]に[友|とも]だちに[会|あ]います。", "en": "I'm meeting a friend on Sunday." },
+      { "jp": "また[会|あ]いましょう。", "en": "Let's meet again." }
+    ],
+    "lookalikes": ["今"],
+    "group": "places"
+  },
+  {
+    "k": "何",
+    "keyword": "what",
+    "meanings": ["what", "how many"],
+    "strokes": 7,
+    "on": ["カ"],
+    "kun": ["なに", "なん"],
+    "origin": "A person (亻) plus 可 (sound). It first showed a person carrying a load on the shoulder (now 荷) and was borrowed for the question word 'what'.",
+    "parts": [{ "c": "亻", "n": "person" }, { "c": "可", "n": "can, possible" }],
+    "story": "A PERSON stares at a strange box (可) with a hook on it, scratching their head: \"WHAT is this?\"",
+    "readingHook": "NANI — \"NANNY, what?!\" the confused kid asks.",
+    "readingTip": "Use なん before d/t/n sounds and counters (何ですか, 何時, 何人); use なに before を, が and most other words (何を食べますか).",
+    "vocab": [
+      { "w": "何", "r": "なに / なん", "m": "what" },
+      { "w": "何時", "r": "なんじ", "m": "what time" },
+      { "w": "何人", "r": "なんにん", "m": "how many people" },
+      { "w": "何曜日", "r": "なんようび", "m": "what day of the week" },
+      { "w": "何か", "r": "なにか", "m": "something" }
+    ],
+    "sentences": [
+      { "jp": "これは[何|なん]ですか。", "en": "What is this?" },
+      { "jp": "[何|なに]を[飲|の]みますか。", "en": "What will you drink?" }
+    ],
+    "lookalikes": [],
+    "group": "places"
+  }
+]
